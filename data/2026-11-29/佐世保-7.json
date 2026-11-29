@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-29",
+  "venue": "佐世保",
+  "race": 7,
+  "raceId": "202611298507",
+  "riders": [
+    {
+      "number": 1,
+      "name": "鈴木 那樹",
+      "snum": "015986",
+      "style": "逃",
+      "score": "79.87",
+      "back": 18,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507"
+      }
+    },
+    {
+      "number": 2,
+      "name": "武田 和也",
+      "snum": "014254",
+      "style": "両",
+      "score": "72.22",
+      "back": 7,
+      "start": 16,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507"
+      }
+    },
+    {
+      "number": 3,
+      "name": "勝沼 遼",
+      "snum": "015976",
+      "style": "逃",
+      "score": "77.67",
+      "back": 14,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507"
+      }
+    },
+    {
+      "number": 4,
+      "name": "角田 吏",
+      "snum": "015874",
+      "style": "逃",
+      "score": "77.00",
+      "back": 10,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507"
+      }
+    },
+    {
+      "number": 5,
+      "name": "佐藤 有輝",
+      "snum": "013705",
+      "style": "追",
+      "score": "72.97",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507"
+      }
+    },
+    {
+      "number": 6,
+      "name": "渡邊 政幸",
+      "snum": "014069",
+      "style": "追",
+      "score": "68.42",
+      "back": 0,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507"
+      }
+    },
+    {
+      "number": 7,
+      "name": "小川 大地",
+      "snum": "014699",
+      "style": "追",
+      "score": "75.93",
+      "back": 0,
+      "start": 16,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202611298507"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      5
+    ],
+    [
+      4,
+      7,
+      2
+    ],
+    [
+      3,
+      6
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202611298507"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-11-29T07:08:57.633Z",
+  "lineUpdatedAt": "2026-11-29T07:08:57.633Z"
+}

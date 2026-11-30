@@ -1,0 +1,135 @@
+{
+  "date": "2026-11-30",
+  "venue": "熊本",
+  "race": 5,
+  "raceId": "202611308705",
+  "riders": [
+    {
+      "number": 1,
+      "name": "久保田 智之",
+      "snum": "016008",
+      "style": "逃",
+      "score": "79.56",
+      "back": 15,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705"
+      }
+    },
+    {
+      "number": 2,
+      "name": "石田 宏樹",
+      "snum": "014124",
+      "style": "両",
+      "score": "73.08",
+      "back": 6,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705"
+      }
+    },
+    {
+      "number": 3,
+      "name": "薮田 貴幸",
+      "snum": "014365",
+      "style": "追",
+      "score": "72.14",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705"
+      }
+    },
+    {
+      "number": 4,
+      "name": "曽我部 匡史",
+      "snum": "013508",
+      "style": "追",
+      "score": "69.90",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705"
+      }
+    },
+    {
+      "number": 5,
+      "name": "倉岡 慎太郎",
+      "snum": "011665",
+      "style": "追",
+      "score": "69.61",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705"
+      }
+    },
+    {
+      "number": 6,
+      "name": "長岡 豪",
+      "snum": "014154",
+      "style": "追",
+      "score": "64.77",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705"
+      }
+    },
+    {
+      "number": 7,
+      "name": "花村 直人",
+      "snum": "012677",
+      "style": "両",
+      "score": "64.67",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202611308705"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      5,
+      4,
+      7
+    ],
+    [
+      2,
+      3,
+      6
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "KEIRIN.JP",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202611308705"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-11-30T07:57:30.584Z"
+}

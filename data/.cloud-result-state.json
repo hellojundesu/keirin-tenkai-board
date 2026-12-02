@@ -15387,6 +15387,44 @@
         "publishable_records": 189
       },
       "updated_at": "2026-12-01T09:04:05.371352Z"
+    },
+    "2026-12-02": {
+      "races": {},
+      "manifest": {
+        "schema_version": 1,
+        "race_date": "2026-12-02",
+        "generation_id": null,
+        "generation_status": "partial",
+        "day_state": "schedule_failed",
+        "expected_race_ids": [],
+        "counts": {
+          "schedule_failed": 1
+        },
+        "generated_at": "2026-12-02T15:44:53.676588Z",
+        "publishable_records": 0,
+        "error_class": "ValueError",
+        "error_summary": "開催場一覧を確認できません（開催なしまたは構造変更）"
+      },
+      "updated_at": "2026-12-02T15:44:53.676611Z"
+    },
+    "2026-12-01": {
+      "races": {},
+      "manifest": {
+        "schema_version": 1,
+        "race_date": "2026-12-01",
+        "generation_id": null,
+        "generation_status": "partial",
+        "day_state": "schedule_failed",
+        "expected_race_ids": [],
+        "counts": {
+          "schedule_failed": 1
+        },
+        "generated_at": "2026-12-02T15:44:54.687567Z",
+        "publishable_records": 0,
+        "error_class": "ValueError",
+        "error_summary": "開催場一覧を確認できません（開催なしまたは構造変更）"
+      },
+      "updated_at": "2026-12-02T15:44:54.687591Z"
     }
   }
 }

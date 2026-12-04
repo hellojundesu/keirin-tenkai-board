@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-04",
+  "venue": "高知",
+  "race": 5,
+  "raceId": "202612047405",
+  "riders": [
+    {
+      "number": 1,
+      "name": "鈴木 庸之",
+      "snum": "014235",
+      "style": "両",
+      "score": "93.38",
+      "back": 2,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405"
+      }
+    },
+    {
+      "number": 2,
+      "name": "長野 魅切",
+      "snum": "015927",
+      "style": "逃",
+      "score": "93.75",
+      "back": 13,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405"
+      }
+    },
+    {
+      "number": 3,
+      "name": "那須 久幸",
+      "snum": "012705",
+      "style": "追",
+      "score": "91.33",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405"
+      }
+    },
+    {
+      "number": 4,
+      "name": "滝本 泰行",
+      "snum": "015060",
+      "style": "両",
+      "score": "94.95",
+      "back": 0,
+      "start": 9,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405"
+      }
+    },
+    {
+      "number": 5,
+      "name": "仁藤 秀",
+      "snum": "015442",
+      "style": "両",
+      "score": "96.30",
+      "back": 1,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405"
+      }
+    },
+    {
+      "number": 6,
+      "name": "藤原 浩",
+      "snum": "013890",
+      "style": "追",
+      "score": "90.53",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405"
+      }
+    },
+    {
+      "number": 7,
+      "name": "中村 隆生",
+      "snum": "015424",
+      "style": "逃",
+      "score": "95.81",
+      "back": 12,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612047405"
+      }
+    }
+  ],
+  "lines": [
+    [
+      7,
+      1
+    ],
+    [
+      2,
+      6,
+      3
+    ],
+    [
+      5
+    ],
+    [
+      4
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "KEIRIN.JP",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612047405"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-04T00:55:58.325Z"
+}

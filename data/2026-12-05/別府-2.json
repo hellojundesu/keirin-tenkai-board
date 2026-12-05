@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-05",
+  "venue": "別府",
+  "race": 2,
+  "raceId": "202612058602",
+  "riders": [
+    {
+      "number": 1,
+      "name": "徳田 匠",
+      "snum": "015540",
+      "style": "逃",
+      "score": "101.39",
+      "back": 13,
+      "start": 11,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602"
+      }
+    },
+    {
+      "number": 2,
+      "name": "小笠原 光",
+      "snum": "015416",
+      "style": "両",
+      "score": "94.79",
+      "back": 1,
+      "start": 7,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602"
+      }
+    },
+    {
+      "number": 3,
+      "name": "今井 聡",
+      "snum": "015250",
+      "style": "追",
+      "score": "99.61",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602"
+      }
+    },
+    {
+      "number": 4,
+      "name": "加倉 正義",
+      "snum": "012478",
+      "style": "追",
+      "score": "93.06",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602"
+      }
+    },
+    {
+      "number": 5,
+      "name": "山口 多聞",
+      "snum": "015608",
+      "style": "逃",
+      "score": "100.30",
+      "back": 8,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602"
+      }
+    },
+    {
+      "number": 6,
+      "name": "高橋 成英",
+      "snum": "014026",
+      "style": "両",
+      "score": "91.26",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602"
+      }
+    },
+    {
+      "number": 7,
+      "name": "近藤 誠二",
+      "snum": "013357",
+      "style": "追",
+      "score": "96.34",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602"
+      }
+    },
+    {
+      "number": 8,
+      "name": "島田 竜二",
+      "snum": "013074",
+      "style": "追",
+      "score": "92.48",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602"
+      }
+    },
+    {
+      "number": 9,
+      "name": "竹内 雄作",
+      "snum": "014752",
+      "style": "逃",
+      "score": "98.39",
+      "back": 4,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058602"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      7
+    ],
+    [
+      2,
+      8,
+      4
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      9,
+      6
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612058602"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-05T07:28:26.708Z",
+  "lineUpdatedAt": "2026-12-05T07:28:26.708Z"
+}

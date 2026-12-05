@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-05",
+  "venue": "別府",
+  "race": 7,
+  "raceId": "202612058607",
+  "riders": [
+    {
+      "number": 1,
+      "name": "渡口 勝成",
+      "snum": "015551",
+      "style": "逃",
+      "score": "103.30",
+      "back": 8,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607"
+      }
+    },
+    {
+      "number": 2,
+      "name": "荒澤 貴史",
+      "snum": "013669",
+      "style": "追",
+      "score": "100.90",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607"
+      }
+    },
+    {
+      "number": 3,
+      "name": "横関 裕樹",
+      "snum": "014754",
+      "style": "両",
+      "score": "102.05",
+      "back": 0,
+      "start": 9,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607"
+      }
+    },
+    {
+      "number": 4,
+      "name": "原田 亮太",
+      "snum": "015352",
+      "style": "逃",
+      "score": "100.00",
+      "back": 9,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607"
+      }
+    },
+    {
+      "number": 5,
+      "name": "嶋田 誠也",
+      "snum": "015128",
+      "style": "追",
+      "score": "101.52",
+      "back": 1,
+      "start": 9,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607"
+      }
+    },
+    {
+      "number": 6,
+      "name": "谷口 明正",
+      "snum": "014978",
+      "style": "両",
+      "score": "93.15",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607"
+      }
+    },
+    {
+      "number": 7,
+      "name": "須永 優太",
+      "snum": "014358",
+      "style": "追",
+      "score": "107.39",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607"
+      }
+    },
+    {
+      "number": 8,
+      "name": "加藤 圭一",
+      "snum": "013702",
+      "style": "追",
+      "score": "99.00",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607"
+      }
+    },
+    {
+      "number": 9,
+      "name": "坂本 貴史",
+      "snum": "014348",
+      "style": "両",
+      "score": "104.43",
+      "back": 4,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612058607"
+      }
+    }
+  ],
+  "lines": [
+    [
+      3,
+      6
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      9,
+      7,
+      2
+    ],
+    [
+      4,
+      8
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612058607"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-05T07:28:32.646Z",
+  "lineUpdatedAt": "2026-12-05T07:28:32.646Z"
+}

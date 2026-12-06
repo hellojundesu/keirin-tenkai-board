@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-06",
+  "venue": "別府",
+  "race": 6,
+  "raceId": "202612068606",
+  "riders": [
+    {
+      "number": 1,
+      "name": "内藤 宣彦",
+      "snum": "012339",
+      "style": "追",
+      "score": "106.77",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606"
+      }
+    },
+    {
+      "number": 2,
+      "name": "山口 多聞",
+      "snum": "015608",
+      "style": "逃",
+      "score": "100.30",
+      "back": 8,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606"
+      }
+    },
+    {
+      "number": 3,
+      "name": "元砂 勇雪",
+      "snum": "014946",
+      "style": "追",
+      "score": "98.89",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606"
+      }
+    },
+    {
+      "number": 4,
+      "name": "近藤 誠二",
+      "snum": "013357",
+      "style": "追",
+      "score": "96.34",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606"
+      }
+    },
+    {
+      "number": 5,
+      "name": "渡邉 一成",
+      "snum": "013921",
+      "style": "両",
+      "score": "103.52",
+      "back": 8,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606"
+      }
+    },
+    {
+      "number": 6,
+      "name": "酒井 拳蔵",
+      "snum": "015113",
+      "style": "両",
+      "score": "93.13",
+      "back": 2,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606"
+      }
+    },
+    {
+      "number": 7,
+      "name": "山下 渡",
+      "snum": "014138",
+      "style": "追",
+      "score": "101.05",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606"
+      }
+    },
+    {
+      "number": 8,
+      "name": "小林 令",
+      "snum": "015092",
+      "style": "追",
+      "score": "95.67",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606"
+      }
+    },
+    {
+      "number": 9,
+      "name": "佐伯 亮輔",
+      "snum": "015276",
+      "style": "逃",
+      "score": "97.15",
+      "back": 7,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612068606"
+      }
+    }
+  ],
+  "lines": [
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      2,
+      7,
+      8
+    ],
+    [
+      9,
+      4
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612068606"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-06T07:15:08.426Z",
+  "lineUpdatedAt": "2026-12-06T07:15:08.426Z"
+}

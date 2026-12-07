@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-07",
+  "venue": "岐阜",
+  "race": 6,
+  "raceId": "202612074306",
+  "riders": [
+    {
+      "number": 1,
+      "name": "小浦 凪",
+      "snum": "015447",
+      "style": "両",
+      "score": "87.14",
+      "back": 5,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306"
+      }
+    },
+    {
+      "number": 2,
+      "name": "土岐 幹多",
+      "snum": "013576",
+      "style": "追",
+      "score": "86.00",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306"
+      }
+    },
+    {
+      "number": 3,
+      "name": "竹内 一暢",
+      "snum": "013641",
+      "style": "追",
+      "score": "83.92",
+      "back": 0,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306"
+      }
+    },
+    {
+      "number": 4,
+      "name": "三好 陽一",
+      "snum": "013970",
+      "style": "両",
+      "score": "81.92",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306"
+      }
+    },
+    {
+      "number": 5,
+      "name": "星島 太",
+      "snum": "012298",
+      "style": "追",
+      "score": "80.08",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306"
+      }
+    },
+    {
+      "number": 6,
+      "name": "中岡 海",
+      "snum": "015736",
+      "style": "逃",
+      "score": "76.22",
+      "back": 1,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612074306"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      6,
+      4,
+      5
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "KEIRIN.JP",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612074306"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-07T07:50:52.660Z"
+}

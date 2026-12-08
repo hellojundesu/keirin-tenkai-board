@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-08",
+  "venue": "松阪",
+  "race": 1,
+  "raceId": "202612084701",
+  "riders": [
+    {
+      "number": 1,
+      "name": "川村 昭弘",
+      "snum": "013408",
+      "style": "追",
+      "score": "74.92",
+      "back": 0,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701"
+      }
+    },
+    {
+      "number": 2,
+      "name": "岸川 哲也",
+      "snum": "015007",
+      "style": "両",
+      "score": "75.52",
+      "back": 7,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701"
+      }
+    },
+    {
+      "number": 3,
+      "name": "藤井 凜太郎",
+      "snum": "016012",
+      "style": "逃",
+      "score": "71.48",
+      "back": 10,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701"
+      }
+    },
+    {
+      "number": 4,
+      "name": "島田 茂希",
+      "snum": "014202",
+      "style": "逃",
+      "score": "68.52",
+      "back": 11,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701"
+      }
+    },
+    {
+      "number": 5,
+      "name": "龍門 慎太郎",
+      "snum": "014550",
+      "style": "追",
+      "score": "72.65",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701"
+      }
+    },
+    {
+      "number": 6,
+      "name": "中嶋 響",
+      "snum": "015824",
+      "style": "逃",
+      "score": "67.53",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701"
+      }
+    },
+    {
+      "number": 7,
+      "name": "吉田 彰久",
+      "snum": "013359",
+      "style": "追",
+      "score": "69.83",
+      "back": 0,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612084701"
+      }
+    }
+  ],
+  "lines": [
+    [
+      4,
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3,
+      5,
+      7
+    ],
+    [
+      6
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612084701"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-08T10:48:45.306Z",
+  "lineUpdatedAt": "2026-12-08T10:48:45.306Z"
+}

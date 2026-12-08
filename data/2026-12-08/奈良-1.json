@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-08",
+  "venue": "奈良",
+  "race": 1,
+  "raceId": "202612085301",
+  "riders": [
+    {
+      "number": 1,
+      "name": "小川 大地",
+      "snum": "014699",
+      "style": "追",
+      "score": "76.42",
+      "back": 0,
+      "start": 14,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301"
+      }
+    },
+    {
+      "number": 2,
+      "name": "磯村 蓮太",
+      "snum": "015355",
+      "style": "逃",
+      "score": "72.35",
+      "back": 7,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301"
+      }
+    },
+    {
+      "number": 3,
+      "name": "川上 修平",
+      "snum": "014776",
+      "style": "追",
+      "score": "71.62",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301"
+      }
+    },
+    {
+      "number": 4,
+      "name": "後田 康成",
+      "snum": "012997",
+      "style": "追",
+      "score": "71.04",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301"
+      }
+    },
+    {
+      "number": 5,
+      "name": "古城 英之",
+      "snum": "013216",
+      "style": "追",
+      "score": "69.71",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301"
+      }
+    },
+    {
+      "number": 6,
+      "name": "坂本 佳憲",
+      "snum": "014099",
+      "style": "追",
+      "score": "67.71",
+      "back": 0,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301"
+      }
+    },
+    {
+      "number": 7,
+      "name": "柳澤 達也",
+      "snum": "012753",
+      "style": "追",
+      "score": "66.90",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612085301"
+      }
+    }
+  ],
+  "lines": [
+    [
+      2,
+      1,
+      6,
+      5,
+      3
+    ],
+    [
+      4
+    ],
+    [
+      7
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "KEIRIN.JP",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612085301"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-08T10:48:54.348Z"
+}

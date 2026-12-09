@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-09",
+  "venue": "宇都宮",
+  "race": 5,
+  "raceId": "202612092405",
+  "riders": [
+    {
+      "number": 1,
+      "name": "一ノ瀬 匠",
+      "snum": "014267",
+      "style": "逃",
+      "score": "89.38",
+      "back": 12,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405"
+      }
+    },
+    {
+      "number": 2,
+      "name": "志水 祐彦",
+      "snum": "014400",
+      "style": "追",
+      "score": "85.05",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405"
+      }
+    },
+    {
+      "number": 3,
+      "name": "藤田 楓",
+      "snum": "015919",
+      "style": "逃",
+      "score": "95.00",
+      "back": 20,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405"
+      }
+    },
+    {
+      "number": 4,
+      "name": "小林 史也",
+      "snum": "015057",
+      "style": "逃",
+      "score": "86.13",
+      "back": 15,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405"
+      }
+    },
+    {
+      "number": 5,
+      "name": "小野 裕次",
+      "snum": "014455",
+      "style": "追",
+      "score": "89.91",
+      "back": 0,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405"
+      }
+    },
+    {
+      "number": 6,
+      "name": "河上 陽一",
+      "snum": "014737",
+      "style": "両",
+      "score": "81.92",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405"
+      }
+    },
+    {
+      "number": 7,
+      "name": "福島 栄一",
+      "snum": "014326",
+      "style": "追",
+      "score": "91.19",
+      "back": 0,
+      "start": 10,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612092405"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      5,
+      6
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      3,
+      7
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612092405"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-09T11:02:56.554Z",
+  "lineUpdatedAt": "2026-12-09T11:02:56.554Z"
+}

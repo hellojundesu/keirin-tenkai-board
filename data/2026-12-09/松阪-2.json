@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-09",
+  "venue": "松阪",
+  "race": 2,
+  "raceId": "202612094702",
+  "riders": [
+    {
+      "number": 1,
+      "name": "中 秀平",
+      "snum": "015890",
+      "style": "逃",
+      "score": "73.63",
+      "back": 12,
+      "start": 21,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702"
+      }
+    },
+    {
+      "number": 2,
+      "name": "龍門 慎太郎",
+      "snum": "014550",
+      "style": "追",
+      "score": "72.65",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702"
+      }
+    },
+    {
+      "number": 3,
+      "name": "中野 功史",
+      "snum": "013663",
+      "style": "追",
+      "score": "65.89",
+      "back": 1,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702"
+      }
+    },
+    {
+      "number": 4,
+      "name": "玉村 元気",
+      "snum": "014872",
+      "style": "両",
+      "score": "70.28",
+      "back": 6,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702"
+      }
+    },
+    {
+      "number": 5,
+      "name": "中山 敬太郎",
+      "snum": "014853",
+      "style": "追",
+      "score": "63.50",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702"
+      }
+    },
+    {
+      "number": 6,
+      "name": "伊藤 司",
+      "snum": "013531",
+      "style": "逃",
+      "score": "62.97",
+      "back": 1,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702"
+      }
+    },
+    {
+      "number": 7,
+      "name": "高橋 由記",
+      "snum": "013927",
+      "style": "追",
+      "score": "69.70",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612094702"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      7
+    ],
+    [
+      3
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612094702"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-09T11:03:34.109Z",
+  "lineUpdatedAt": "2026-12-09T11:03:34.109Z"
+}

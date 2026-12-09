@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-09",
+  "venue": "高知",
+  "race": 6,
+  "raceId": "202612097406",
+  "riders": [
+    {
+      "number": 1,
+      "name": "福地 晶",
+      "snum": "015963",
+      "style": "逃",
+      "score": "76.29",
+      "back": 6,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406"
+      }
+    },
+    {
+      "number": 2,
+      "name": "佐藤 有輝",
+      "snum": "013705",
+      "style": "追",
+      "score": "73.78",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406"
+      }
+    },
+    {
+      "number": 3,
+      "name": "大室 翔",
+      "snum": "015062",
+      "style": "逃",
+      "score": "72.95",
+      "back": 6,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406"
+      }
+    },
+    {
+      "number": 4,
+      "name": "高嶋 一朗",
+      "snum": "011935",
+      "style": "追",
+      "score": "70.93",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406"
+      }
+    },
+    {
+      "number": 5,
+      "name": "村松 俊弥",
+      "snum": "014516",
+      "style": "追",
+      "score": "69.94",
+      "back": 0,
+      "start": 10,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406"
+      }
+    },
+    {
+      "number": 6,
+      "name": "赤星 俊光",
+      "snum": "013818",
+      "style": "追",
+      "score": "66.00",
+      "back": 1,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406"
+      }
+    },
+    {
+      "number": 7,
+      "name": "野崎 修一",
+      "snum": "011346",
+      "style": "追",
+      "score": "65.92",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612097406"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      2,
+      5,
+      7
+    ],
+    [
+      6
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "KEIRIN.JP",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612097406"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-09T11:03:55.905Z"
+}

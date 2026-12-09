@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-09",
+  "venue": "防府",
+  "race": 5,
+  "raceId": "202612096305",
+  "riders": [
+    {
+      "number": 1,
+      "name": "山崎 翼",
+      "snum": "014494",
+      "style": "逃",
+      "score": "87.00",
+      "back": 2,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305"
+      }
+    },
+    {
+      "number": 2,
+      "name": "市本 隆司",
+      "snum": "012757",
+      "style": "両",
+      "score": "85.88",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305"
+      }
+    },
+    {
+      "number": 3,
+      "name": "佐藤 雅彦",
+      "snum": "013827",
+      "style": "追",
+      "score": "87.19",
+      "back": 0,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305"
+      }
+    },
+    {
+      "number": 4,
+      "name": "齊藤 英伊須",
+      "snum": "015781",
+      "style": "逃",
+      "score": "92.33",
+      "back": 10,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305"
+      }
+    },
+    {
+      "number": 5,
+      "name": "小玉 拓真",
+      "snum": "014679",
+      "style": "両",
+      "score": "97.90",
+      "back": 2,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305"
+      }
+    },
+    {
+      "number": 6,
+      "name": "隅 直幸",
+      "snum": "013652",
+      "style": "追",
+      "score": "82.50",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305"
+      }
+    },
+    {
+      "number": 7,
+      "name": "安東 宏高",
+      "snum": "014116",
+      "style": "追",
+      "score": "83.53",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612096305"
+      }
+    }
+  ],
+  "lines": [
+    [
+      5,
+      2,
+      6
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      4,
+      3
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612096305"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-09T11:03:47.888Z",
+  "lineUpdatedAt": "2026-12-09T11:03:47.888Z"
+}

@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-09",
+  "venue": "高知",
+  "race": 5,
+  "raceId": "202612097405",
+  "riders": [
+    {
+      "number": 1,
+      "name": "入田 龍馬",
+      "snum": "015846",
+      "style": "逃",
+      "score": "76.19",
+      "back": 7,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405"
+      }
+    },
+    {
+      "number": 2,
+      "name": "中込 健太",
+      "snum": "015511",
+      "style": "逃",
+      "score": "72.67",
+      "back": 9,
+      "start": 14,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405"
+      }
+    },
+    {
+      "number": 3,
+      "name": "仙石 淳",
+      "snum": "012832",
+      "style": "追",
+      "score": "72.46",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405"
+      }
+    },
+    {
+      "number": 4,
+      "name": "爲田 学",
+      "snum": "012507",
+      "style": "追",
+      "score": "69.63",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405"
+      }
+    },
+    {
+      "number": 5,
+      "name": "清家 大夢",
+      "snum": "016005",
+      "style": "逃",
+      "score": "69.53",
+      "back": 10,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405"
+      }
+    },
+    {
+      "number": 6,
+      "name": "齋藤 仁",
+      "snum": "013588",
+      "style": "追",
+      "score": "69.17",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405"
+      }
+    },
+    {
+      "number": 7,
+      "name": "煤賀 隆幸",
+      "snum": "012934",
+      "style": "追",
+      "score": "68.85",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612097405"
+      }
+    }
+  ],
+  "lines": [
+    [
+      2,
+      7
+    ],
+    [
+      1,
+      3,
+      4
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "KEIRIN.JP",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612097405"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-09T11:03:55.120Z"
+}

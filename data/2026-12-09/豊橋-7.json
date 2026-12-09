@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-09",
+  "venue": "豊橋",
+  "race": 7,
+  "raceId": "202612094507",
+  "riders": [
+    {
+      "number": 1,
+      "name": "金澤 幸司",
+      "snum": "014135",
+      "style": "追",
+      "score": "93.83",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507"
+      }
+    },
+    {
+      "number": 2,
+      "name": "飯田 辰哉",
+      "snum": "012728",
+      "style": "追",
+      "score": "93.57",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507"
+      }
+    },
+    {
+      "number": 3,
+      "name": "馬場 和広",
+      "snum": "014658",
+      "style": "両",
+      "score": "92.42",
+      "back": 3,
+      "start": 7,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507"
+      }
+    },
+    {
+      "number": 4,
+      "name": "鈴木 輝大",
+      "snum": "015254",
+      "style": "追",
+      "score": "92.38",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507"
+      }
+    },
+    {
+      "number": 5,
+      "name": "菊地 圭",
+      "snum": "015689",
+      "style": "逃",
+      "score": "92.33",
+      "back": 8,
+      "start": 15,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507"
+      }
+    },
+    {
+      "number": 6,
+      "name": "中野 雄喜",
+      "snum": "015184",
+      "style": "両",
+      "score": "91.90",
+      "back": 5,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507"
+      }
+    },
+    {
+      "number": 7,
+      "name": "疋田 力也",
+      "snum": "015536",
+      "style": "両",
+      "score": "91.90",
+      "back": 5,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612094507"
+      }
+    }
+  ],
+  "lines": [
+    [
+      5,
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      7
+    ],
+    [
+      6
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "KEIRIN.JP",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612094507"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-09T11:03:30.704Z"
+}

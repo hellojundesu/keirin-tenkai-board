@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-10",
+  "venue": "佐世保",
+  "race": 8,
+  "raceId": "202612108508",
+  "riders": [
+    {
+      "number": 1,
+      "name": "山口 富生",
+      "snum": "012450",
+      "style": "追",
+      "score": "105.50",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508"
+      }
+    },
+    {
+      "number": 2,
+      "name": "渡邉 豪大",
+      "snum": "015052",
+      "style": "追",
+      "score": "103.00",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508"
+      }
+    },
+    {
+      "number": 3,
+      "name": "須永 優太",
+      "snum": "014358",
+      "style": "追",
+      "score": "107.55",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508"
+      }
+    },
+    {
+      "number": 4,
+      "name": "都築 巧",
+      "snum": "015733",
+      "style": "両",
+      "score": "97.15",
+      "back": 0,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508"
+      }
+    },
+    {
+      "number": 5,
+      "name": "大川 剛",
+      "snum": "015598",
+      "style": "逃",
+      "score": "102.81",
+      "back": 11,
+      "start": 7,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508"
+      }
+    },
+    {
+      "number": 6,
+      "name": "吉武 信太朗",
+      "snum": "015064",
+      "style": "逃",
+      "score": "94.00",
+      "back": 2,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508"
+      }
+    },
+    {
+      "number": 7,
+      "name": "三谷 竜生",
+      "snum": "014873",
+      "style": "両",
+      "score": "108.68",
+      "back": 1,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508"
+      }
+    },
+    {
+      "number": 8,
+      "name": "水谷 良和",
+      "snum": "012592",
+      "style": "追",
+      "score": "94.29",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508"
+      }
+    },
+    {
+      "number": 9,
+      "name": "林 慶次郎",
+      "snum": "015207",
+      "style": "逃",
+      "score": "102.80",
+      "back": 9,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108508"
+      }
+    }
+  ],
+  "lines": [
+    [
+      7,
+      1,
+      8
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      6,
+      4
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612108508"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-10T14:16:42.619Z",
+  "lineUpdatedAt": "2026-12-10T14:16:42.619Z"
+}

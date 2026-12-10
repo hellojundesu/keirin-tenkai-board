@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-10",
+  "venue": "佐世保",
+  "race": 1,
+  "raceId": "202612108501",
+  "riders": [
+    {
+      "number": 1,
+      "name": "松崎 広太",
+      "snum": "015692",
+      "style": "逃",
+      "score": "110.05",
+      "back": 6,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501"
+      }
+    },
+    {
+      "number": 2,
+      "name": "筒井 敦史",
+      "snum": "013737",
+      "style": "追",
+      "score": "103.55",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501"
+      }
+    },
+    {
+      "number": 3,
+      "name": "山田 諒",
+      "snum": "015268",
+      "style": "両",
+      "score": "101.85",
+      "back": 0,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501"
+      }
+    },
+    {
+      "number": 4,
+      "name": "村上 直久",
+      "snum": "014465",
+      "style": "両",
+      "score": "96.41",
+      "back": 7,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501"
+      }
+    },
+    {
+      "number": 5,
+      "name": "栗山 和樹",
+      "snum": "015815",
+      "style": "逃",
+      "score": "103.85",
+      "back": 1,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501"
+      }
+    },
+    {
+      "number": 6,
+      "name": "齋藤 登志信",
+      "snum": "013306",
+      "style": "追",
+      "score": "94.90",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501"
+      }
+    },
+    {
+      "number": 7,
+      "name": "佐伯 亮輔",
+      "snum": "015276",
+      "style": "逃",
+      "score": "97.82",
+      "back": 9,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501"
+      }
+    },
+    {
+      "number": 8,
+      "name": "花田 将司",
+      "snum": "014710",
+      "style": "両",
+      "score": "96.13",
+      "back": 0,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501"
+      }
+    },
+    {
+      "number": 9,
+      "name": "佐藤 友和",
+      "snum": "013904",
+      "style": "両",
+      "score": "109.35",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612108501"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      9,
+      6
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      4,
+      8
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612108501"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-10T14:16:33.776Z",
+  "lineUpdatedAt": "2026-12-10T14:16:33.776Z"
+}

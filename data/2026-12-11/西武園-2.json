@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-11",
+  "venue": "西武園",
+  "race": 2,
+  "raceId": "202612112602",
+  "riders": [
+    {
+      "number": 1,
+      "name": "竹内 真一",
+      "snum": "014040",
+      "style": "追",
+      "score": "84.50",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602"
+      }
+    },
+    {
+      "number": 2,
+      "name": "奥出 良",
+      "snum": "015102",
+      "style": "逃",
+      "score": "83.78",
+      "back": 3,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602"
+      }
+    },
+    {
+      "number": 3,
+      "name": "金子 周一郎",
+      "snum": "013172",
+      "style": "追",
+      "score": "81.96",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602"
+      }
+    },
+    {
+      "number": 4,
+      "name": "吉成 貴博",
+      "snum": "014637",
+      "style": "追",
+      "score": "81.11",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602"
+      }
+    },
+    {
+      "number": 5,
+      "name": "片折 勇輝",
+      "snum": "014449",
+      "style": "両",
+      "score": "81.00",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602"
+      }
+    },
+    {
+      "number": 6,
+      "name": "小坂 敏之",
+      "snum": "012861",
+      "style": "追",
+      "score": "80.56",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602"
+      }
+    },
+    {
+      "number": 7,
+      "name": "細沼 健治",
+      "snum": "014011",
+      "style": "両",
+      "score": "78.00",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612112602"
+      }
+    }
+  ],
+  "lines": [
+    [
+      5,
+      1,
+      4
+    ],
+    [
+      2,
+      3,
+      7,
+      6
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612112602"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-11T14:53:46.575Z",
+  "lineUpdatedAt": "2026-12-11T14:53:46.575Z"
+}

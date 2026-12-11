@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-11",
+  "venue": "佐世保",
+  "race": 5,
+  "raceId": "202612118505",
+  "riders": [
+    {
+      "number": 1,
+      "name": "林 慶次郎",
+      "snum": "015207",
+      "style": "逃",
+      "score": "102.80",
+      "back": 9,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505"
+      }
+    },
+    {
+      "number": 2,
+      "name": "柿本 大貴",
+      "snum": "015251",
+      "style": "逃",
+      "score": "95.00",
+      "back": 4,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505"
+      }
+    },
+    {
+      "number": 3,
+      "name": "板垣 昴",
+      "snum": "015329",
+      "style": "逃",
+      "score": "98.29",
+      "back": 1,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505"
+      }
+    },
+    {
+      "number": 4,
+      "name": "齋藤 登志信",
+      "snum": "013306",
+      "style": "追",
+      "score": "94.90",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505"
+      }
+    },
+    {
+      "number": 5,
+      "name": "佐藤 大地",
+      "snum": "015818",
+      "style": "逃",
+      "score": "98.75",
+      "back": 6,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505"
+      }
+    },
+    {
+      "number": 6,
+      "name": "水谷 良和",
+      "snum": "012592",
+      "style": "追",
+      "score": "94.29",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505"
+      }
+    },
+    {
+      "number": 7,
+      "name": "磯田 旭",
+      "snum": "014506",
+      "style": "追",
+      "score": "98.52",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505"
+      }
+    },
+    {
+      "number": 8,
+      "name": "伊豆田 浩人",
+      "snum": "013879",
+      "style": "追",
+      "score": "94.53",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505"
+      }
+    },
+    {
+      "number": 9,
+      "name": "梅崎 隆介",
+      "snum": "015654",
+      "style": "両",
+      "score": "97.80",
+      "back": 11,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612118505"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      9
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      3,
+      4,
+      8
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612118505"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-11T14:53:24.906Z",
+  "lineUpdatedAt": "2026-12-11T14:53:24.906Z"
+}

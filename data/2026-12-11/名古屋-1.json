@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-11",
+  "venue": "名古屋",
+  "race": 1,
+  "raceId": "202612114201",
+  "riders": [
+    {
+      "number": 1,
+      "name": "岡田 哲夫",
+      "snum": "014213",
+      "style": "追",
+      "score": "68.52",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201"
+      }
+    },
+    {
+      "number": 2,
+      "name": "伊狩 知人",
+      "snum": "013728",
+      "style": "追",
+      "score": "66.71",
+      "back": 0,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201"
+      }
+    },
+    {
+      "number": 3,
+      "name": "山本 宏明",
+      "snum": "013591",
+      "style": "追",
+      "score": "67.68",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201"
+      }
+    },
+    {
+      "number": 4,
+      "name": "桂馬 将人",
+      "snum": "013998",
+      "style": "両",
+      "score": "69.20",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201"
+      }
+    },
+    {
+      "number": 5,
+      "name": "安本 昇平",
+      "snum": "015283",
+      "style": "逃",
+      "score": "73.00",
+      "back": 1,
+      "start": 7,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201"
+      }
+    },
+    {
+      "number": 6,
+      "name": "大久保 直也",
+      "snum": "013740",
+      "style": "両",
+      "score": "64.00",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201"
+      }
+    },
+    {
+      "number": 7,
+      "name": "菊池 崇訓",
+      "snum": "013678",
+      "style": "追",
+      "score": "66.92",
+      "back": 0,
+      "start": 13,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612114201"
+      }
+    }
+  ],
+  "lines": [
+    [
+      5,
+      3,
+      6
+    ],
+    [
+      4
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      7
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612114201"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-11T14:53:55.815Z",
+  "lineUpdatedAt": "2026-12-11T14:53:55.815Z"
+}

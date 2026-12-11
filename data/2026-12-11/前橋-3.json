@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-11",
+  "venue": "前橋",
+  "race": 3,
+  "raceId": "202612112203",
+  "riders": [
+    {
+      "number": 1,
+      "name": "加藤 大輔",
+      "snum": "013897",
+      "style": "追",
+      "score": "74.00",
+      "back": 0,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203"
+      }
+    },
+    {
+      "number": 2,
+      "name": "近藤 直幹",
+      "snum": "012986",
+      "style": "追",
+      "score": "65.96",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203"
+      }
+    },
+    {
+      "number": 3,
+      "name": "阿部 蒼大",
+      "snum": "015960",
+      "style": "逃",
+      "score": "74.89",
+      "back": 4,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203"
+      }
+    },
+    {
+      "number": 4,
+      "name": "原 司",
+      "snum": "012626",
+      "style": "追",
+      "score": "71.21",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203"
+      }
+    },
+    {
+      "number": 5,
+      "name": "佐藤 魁皇",
+      "snum": "015935",
+      "style": "逃",
+      "score": "76.37",
+      "back": 13,
+      "start": 7,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203"
+      }
+    },
+    {
+      "number": 6,
+      "name": "久保 将史",
+      "snum": "014463",
+      "style": "両",
+      "score": "65.40",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203"
+      }
+    },
+    {
+      "number": 7,
+      "name": "佐藤 純嘉",
+      "snum": "014349",
+      "style": "追",
+      "score": "71.17",
+      "back": 0,
+      "start": 9,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612112203"
+      }
+    }
+  ],
+  "lines": [
+    [
+      5,
+      1,
+      4,
+      2
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      6
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612112203"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-11T14:53:40.658Z",
+  "lineUpdatedAt": "2026-12-11T14:53:40.658Z"
+}

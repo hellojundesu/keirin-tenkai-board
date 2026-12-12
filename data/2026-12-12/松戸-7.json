@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-12",
+  "venue": "松戸",
+  "race": 7,
+  "raceId": "202612123107",
+  "riders": [
+    {
+      "number": 1,
+      "name": "白戸 淳太郎",
+      "snum": "012881",
+      "style": "追",
+      "score": "97.35",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107"
+      }
+    },
+    {
+      "number": 2,
+      "name": "田村 大",
+      "snum": "015572",
+      "style": "逃",
+      "score": "97.57",
+      "back": 8,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107"
+      }
+    },
+    {
+      "number": 3,
+      "name": "佐々木 則幸",
+      "snum": "013295",
+      "style": "追",
+      "score": "99.91",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107"
+      }
+    },
+    {
+      "number": 4,
+      "name": "今藤 康裕",
+      "snum": "014750",
+      "style": "追",
+      "score": "95.15",
+      "back": 0,
+      "start": 9,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107"
+      }
+    },
+    {
+      "number": 5,
+      "name": "保田 浩輔",
+      "snum": "015728",
+      "style": "逃",
+      "score": "96.78",
+      "back": 11,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107"
+      }
+    },
+    {
+      "number": 6,
+      "name": "津村 洸次郎",
+      "snum": "014889",
+      "style": "両",
+      "score": "93.40",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107"
+      }
+    },
+    {
+      "number": 7,
+      "name": "柴田 洋輔",
+      "snum": "014232",
+      "style": "追",
+      "score": "95.92",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612123107"
+      }
+    }
+  ],
+  "lines": [
+    [
+      2,
+      6,
+      7
+    ],
+    [
+      1
+    ],
+    [
+      5,
+      3,
+      4
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612123107"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-12T14:40:13.394Z",
+  "lineUpdatedAt": "2026-12-12T14:40:13.394Z"
+}

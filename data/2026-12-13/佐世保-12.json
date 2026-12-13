@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-13",
+  "venue": "佐世保",
+  "race": 12,
+  "raceId": "202612138512",
+  "riders": [
+    {
+      "number": 1,
+      "name": "荒井 崇博",
+      "snum": "013516",
+      "style": "両",
+      "score": "115.80",
+      "back": 1,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512"
+      }
+    },
+    {
+      "number": 2,
+      "name": "阿部 拓真",
+      "snum": "015035",
+      "style": "両",
+      "score": "115.96",
+      "back": 0,
+      "start": 7,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512"
+      }
+    },
+    {
+      "number": 3,
+      "name": "嘉永 泰斗",
+      "snum": "015298",
+      "style": "逃",
+      "score": "112.71",
+      "back": 6,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512"
+      }
+    },
+    {
+      "number": 4,
+      "name": "三谷 竜生",
+      "snum": "014873",
+      "style": "両",
+      "score": "108.68",
+      "back": 1,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512"
+      }
+    },
+    {
+      "number": 5,
+      "name": "山崎 賢人",
+      "snum": "015213",
+      "style": "逃",
+      "score": "113.83",
+      "back": 12,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512"
+      }
+    },
+    {
+      "number": 6,
+      "name": "瀬戸 晋作",
+      "snum": "015067",
+      "style": "両",
+      "score": "100.83",
+      "back": 3,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512"
+      }
+    },
+    {
+      "number": 7,
+      "name": "北津留 翼",
+      "snum": "014113",
+      "style": "逃",
+      "score": "110.59",
+      "back": 5,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512"
+      }
+    },
+    {
+      "number": 8,
+      "name": "井上 昌己",
+      "snum": "013815",
+      "style": "追",
+      "score": "106.93",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512"
+      }
+    },
+    {
+      "number": 9,
+      "name": "脇本 勇希",
+      "snum": "015362",
+      "style": "逃",
+      "score": "110.14",
+      "back": 5,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612138512"
+      }
+    }
+  ],
+  "lines": [
+    [
+      5,
+      1,
+      8,
+      6
+    ],
+    [
+      2
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      9,
+      4
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612138512"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-13T13:11:23.050Z",
+  "lineUpdatedAt": "2026-12-13T13:11:23.050Z"
+}

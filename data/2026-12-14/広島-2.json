@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-14",
+  "venue": "広島",
+  "race": 2,
+  "raceId": "202612146202",
+  "riders": [
+    {
+      "number": 1,
+      "name": "門脇 翼",
+      "snum": "015156",
+      "style": "両",
+      "score": "82.79",
+      "back": 1,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202"
+      }
+    },
+    {
+      "number": 2,
+      "name": "中野 智公",
+      "snum": "014758",
+      "style": "追",
+      "score": "82.37",
+      "back": 0,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202"
+      }
+    },
+    {
+      "number": 3,
+      "name": "中井 達郎",
+      "snum": "012886",
+      "style": "追",
+      "score": "85.57",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202"
+      }
+    },
+    {
+      "number": 4,
+      "name": "鳥生 知八",
+      "snum": "013143",
+      "style": "追",
+      "score": "78.71",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202"
+      }
+    },
+    {
+      "number": 5,
+      "name": "相笠 翔太",
+      "snum": "014502",
+      "style": "両",
+      "score": "82.71",
+      "back": 4,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202"
+      }
+    },
+    {
+      "number": 6,
+      "name": "堀 僚介",
+      "snum": "015115",
+      "style": "逃",
+      "score": "78.38",
+      "back": 4,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202"
+      }
+    },
+    {
+      "number": 7,
+      "name": "木村 優駿",
+      "snum": "015882",
+      "style": "逃",
+      "score": "90.83",
+      "back": 15,
+      "start": 9,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612146202"
+      }
+    }
+  ],
+  "lines": [
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      4
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612146202"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-14T13:52:08.603Z",
+  "lineUpdatedAt": "2026-12-14T13:52:08.603Z"
+}

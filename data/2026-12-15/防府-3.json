@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-15",
+  "venue": "防府",
+  "race": 3,
+  "raceId": "202612156303",
+  "riders": [
+    {
+      "number": 1,
+      "name": "紫原 政文",
+      "snum": "011854",
+      "style": "追",
+      "score": "87.56",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303"
+      }
+    },
+    {
+      "number": 2,
+      "name": "吉岡 伸太郎",
+      "snum": "015011",
+      "style": "逃",
+      "score": "83.50",
+      "back": 2,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303"
+      }
+    },
+    {
+      "number": 3,
+      "name": "日浦 崇道",
+      "snum": "015112",
+      "style": "逃",
+      "score": "75.81",
+      "back": 1,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303"
+      }
+    },
+    {
+      "number": 4,
+      "name": "田川 辰二",
+      "snum": "012779",
+      "style": "追",
+      "score": "79.42",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303"
+      }
+    },
+    {
+      "number": 5,
+      "name": "一ノ瀬 匠",
+      "snum": "014267",
+      "style": "逃",
+      "score": "88.63",
+      "back": 12,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303"
+      }
+    },
+    {
+      "number": 6,
+      "name": "犬塚 貴之",
+      "snum": "015469",
+      "style": "両",
+      "score": "0.00",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303"
+      }
+    },
+    {
+      "number": 7,
+      "name": "近藤 範昌",
+      "snum": "013491",
+      "style": "追",
+      "score": "85.08",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612156303"
+      }
+    }
+  ],
+  "lines": [
+    [
+      6
+    ],
+    [
+      5,
+      1,
+      4
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      3
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612156303"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-15T10:18:44.054Z",
+  "lineUpdatedAt": "2026-12-15T10:18:44.054Z"
+}

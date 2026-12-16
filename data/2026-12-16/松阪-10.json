@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-16",
+  "venue": "松阪",
+  "race": 10,
+  "raceId": "202612164710",
+  "riders": [
+    {
+      "number": 1,
+      "name": "皿屋 豊",
+      "snum": "015179",
+      "style": "両",
+      "score": "106.31",
+      "back": 4,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710"
+      }
+    },
+    {
+      "number": 2,
+      "name": "雨谷 一樹",
+      "snum": "014505",
+      "style": "両",
+      "score": "109.64",
+      "back": 0,
+      "start": 12,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710"
+      }
+    },
+    {
+      "number": 3,
+      "name": "小岩 大介",
+      "snum": "014117",
+      "style": "追",
+      "score": "108.00",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710"
+      }
+    },
+    {
+      "number": 4,
+      "name": "三浦 貴大",
+      "snum": "015358",
+      "style": "両",
+      "score": "98.42",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710"
+      }
+    },
+    {
+      "number": 5,
+      "name": "梶原 海斗",
+      "snum": "015738",
+      "style": "逃",
+      "score": "102.76",
+      "back": 11,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710"
+      }
+    },
+    {
+      "number": 6,
+      "name": "山根 慶太",
+      "snum": "015729",
+      "style": "逃",
+      "score": "92.47",
+      "back": 5,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710"
+      }
+    },
+    {
+      "number": 7,
+      "name": "大矢 崇弘",
+      "snum": "015043",
+      "style": "追",
+      "score": "106.82",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612164710"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      4
+    ],
+    [
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612164710"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-16T11:20:39.766Z",
+  "lineUpdatedAt": "2026-12-16T11:20:39.766Z"
+}

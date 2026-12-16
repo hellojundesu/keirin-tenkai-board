@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-16",
+  "venue": "久留米",
+  "race": 2,
+  "raceId": "202612168302",
+  "riders": [
+    {
+      "number": 1,
+      "name": "植草 亮介",
+      "snum": "014078",
+      "style": "追",
+      "score": "87.68",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302"
+      }
+    },
+    {
+      "number": 2,
+      "name": "薮 謙治",
+      "snum": "013581",
+      "style": "追",
+      "score": "83.38",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302"
+      }
+    },
+    {
+      "number": 3,
+      "name": "三木 健正",
+      "snum": "015831",
+      "style": "逃",
+      "score": "84.67",
+      "back": 11,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302"
+      }
+    },
+    {
+      "number": 4,
+      "name": "鈴木 謙二",
+      "snum": "014587",
+      "style": "追",
+      "score": "84.30",
+      "back": 0,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302"
+      }
+    },
+    {
+      "number": 5,
+      "name": "野本 翔太",
+      "snum": "014192",
+      "style": "追",
+      "score": "83.71",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302"
+      }
+    },
+    {
+      "number": 6,
+      "name": "堺 文人",
+      "snum": "013729",
+      "style": "追",
+      "score": "82.08",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302"
+      }
+    },
+    {
+      "number": 7,
+      "name": "矢口 大樹",
+      "snum": "014460",
+      "style": "両",
+      "score": "88.48",
+      "back": 6,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612168302"
+      }
+    }
+  ],
+  "lines": [
+    [
+      7,
+      1,
+      4
+    ],
+    [
+      6
+    ],
+    [
+      3,
+      5,
+      2
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612168302"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-16T11:20:43.026Z",
+  "lineUpdatedAt": "2026-12-16T11:20:43.026Z"
+}

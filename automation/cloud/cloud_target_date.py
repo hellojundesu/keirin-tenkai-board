@@ -1,8 +1,8 @@
 """Resolve one immutable race-card target date for a workflow run.
 
-Scheduled runs use the most recent occurrence of their exact UTC cron time,
-then convert that occurrence to JST. This preserves the intended Japanese race
-date even when GitHub starts the job late or after midnight.  Manual runs may explicitly provide a date.
+Use the current Japanese racing date for scheduled runs. A cron expression
+has no event date, so a run delivered early must not silently select yesterday.
+An explicit manual date is the only way to select another racing date.
 """
 
 from __future__ import annotations
@@ -44,10 +44,6 @@ def resolve_target_date(
         minute, hour = (int(match.group(1)), int(match.group(2)))
         if minute > 59 or hour > 23:
             raise ValueError("invalid schedule")
-        scheduled = now.replace(hour=hour, minute=minute, second=0, microsecond=0)
-        if now < scheduled:
-            scheduled -= dt.timedelta(days=1)
-        return (scheduled + dt.timedelta(hours=9)).date().isoformat()
     return (now + dt.timedelta(hours=9)).date().isoformat()
 
 

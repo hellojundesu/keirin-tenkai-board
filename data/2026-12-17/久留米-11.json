@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-17",
+  "venue": "久留米",
+  "race": 11,
+  "raceId": "202612178311",
+  "riders": [
+    {
+      "number": 1,
+      "name": "宿口 陽一",
+      "snum": "014152",
+      "style": "両",
+      "score": "110.46",
+      "back": 0,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311"
+      }
+    },
+    {
+      "number": 2,
+      "name": "伊藤 旭",
+      "snum": "015475",
+      "style": "両",
+      "score": "108.00",
+      "back": 4,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311"
+      }
+    },
+    {
+      "number": 3,
+      "name": "三宅 達也",
+      "snum": "013291",
+      "style": "追",
+      "score": "105.15",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311"
+      }
+    },
+    {
+      "number": 4,
+      "name": "林 大悟",
+      "snum": "015129",
+      "style": "逃",
+      "score": "103.38",
+      "back": 8,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311"
+      }
+    },
+    {
+      "number": 5,
+      "name": "堀江 省吾",
+      "snum": "015522",
+      "style": "逃",
+      "score": "105.54",
+      "back": 15,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311"
+      }
+    },
+    {
+      "number": 6,
+      "name": "友定 祐己",
+      "snum": "013495",
+      "style": "追",
+      "score": "101.63",
+      "back": 0,
+      "start": 7,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311"
+      }
+    },
+    {
+      "number": 7,
+      "name": "日高 裕太",
+      "snum": "015619",
+      "style": "逃",
+      "score": "102.50",
+      "back": 16,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612178311"
+      }
+    }
+  ],
+  "lines": [
+    [
+      5,
+      1
+    ],
+    [
+      2,
+      4,
+      3
+    ],
+    [
+      7,
+      6
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "KEIRIN.JP",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612178311"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-17T05:39:07.007Z"
+}

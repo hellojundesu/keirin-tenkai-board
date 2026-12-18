@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-18",
+  "venue": "西武園",
+  "race": 1,
+  "raceId": "202612182601",
+  "riders": [
+    {
+      "number": 1,
+      "name": "中嶋 樹",
+      "snum": "015542",
+      "style": "逃",
+      "score": "66.77",
+      "back": 7,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601"
+      }
+    },
+    {
+      "number": 2,
+      "name": "櫻井 利之",
+      "snum": "014866",
+      "style": "両",
+      "score": "70.61",
+      "back": 8,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601"
+      }
+    },
+    {
+      "number": 3,
+      "name": "吉松 賢二",
+      "snum": "014064",
+      "style": "両",
+      "score": "69.75",
+      "back": 10,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601"
+      }
+    },
+    {
+      "number": 4,
+      "name": "南 大輔",
+      "snum": "013049",
+      "style": "追",
+      "score": "72.70",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601"
+      }
+    },
+    {
+      "number": 5,
+      "name": "和泉田 喜一",
+      "snum": "011599",
+      "style": "追",
+      "score": "67.71",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601"
+      }
+    },
+    {
+      "number": 6,
+      "name": "山内 大作",
+      "snum": "012970",
+      "style": "追",
+      "score": "65.07",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601"
+      }
+    },
+    {
+      "number": 7,
+      "name": "大薗 宏",
+      "snum": "012634",
+      "style": "追",
+      "score": "70.68",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612182601"
+      }
+    }
+  ],
+  "lines": [
+    [
+      3,
+      7,
+      4
+    ],
+    [
+      1
+    ],
+    [
+      2,
+      5,
+      6
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "KEIRIN.JP",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612182601"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-18T05:04:06.258Z"
+}

@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-18",
+  "venue": "大垣",
+  "race": 3,
+  "raceId": "202612184403",
+  "riders": [
+    {
+      "number": 1,
+      "name": "庄子 琢心",
+      "snum": "015958",
+      "style": "逃",
+      "score": "78.08",
+      "back": 13,
+      "start": 18,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403"
+      }
+    },
+    {
+      "number": 2,
+      "name": "大内 達也",
+      "snum": "012710",
+      "style": "追",
+      "score": "76.76",
+      "back": 0,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403"
+      }
+    },
+    {
+      "number": 3,
+      "name": "山崎 光展",
+      "snum": "014316",
+      "style": "両",
+      "score": "73.09",
+      "back": 3,
+      "start": 12,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403"
+      }
+    },
+    {
+      "number": 4,
+      "name": "岡崎 和久",
+      "snum": "013206",
+      "style": "追",
+      "score": "70.68",
+      "back": 0,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403"
+      }
+    },
+    {
+      "number": 5,
+      "name": "相川 巧",
+      "snum": "014697",
+      "style": "両",
+      "score": "70.10",
+      "back": 5,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403"
+      }
+    },
+    {
+      "number": 6,
+      "name": "平川 雅晃",
+      "snum": "015044",
+      "style": "逃",
+      "score": "69.58",
+      "back": 13,
+      "start": 7,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403"
+      }
+    },
+    {
+      "number": 7,
+      "name": "小林 大能",
+      "snum": "013847",
+      "style": "追",
+      "score": "66.79",
+      "back": 2,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612184403"
+      }
+    }
+  ],
+  "lines": [
+    [
+      7
+    ],
+    [
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612184403"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-18T05:04:15.949Z",
+  "lineUpdatedAt": "2026-12-18T05:04:15.949Z"
+}

@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-19",
+  "venue": "豊橋",
+  "race": 6,
+  "raceId": "202612194506",
+  "riders": [
+    {
+      "number": 1,
+      "name": "瀬戸 栄作",
+      "snum": "015130",
+      "style": "両",
+      "score": "98.07",
+      "back": 2,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506"
+      }
+    },
+    {
+      "number": 2,
+      "name": "中田 雄喜",
+      "snum": "014576",
+      "style": "追",
+      "score": "100.03",
+      "back": 0,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506"
+      }
+    },
+    {
+      "number": 3,
+      "name": "山形 一気",
+      "snum": "014554",
+      "style": "追",
+      "score": "106.35",
+      "back": 0,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506"
+      }
+    },
+    {
+      "number": 4,
+      "name": "青木 瑞樹",
+      "snum": "015725",
+      "style": "逃",
+      "score": "100.74",
+      "back": 15,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506"
+      }
+    },
+    {
+      "number": 5,
+      "name": "古川 宗行",
+      "snum": "014514",
+      "style": "追",
+      "score": "96.39",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506"
+      }
+    },
+    {
+      "number": 6,
+      "name": "島田 竜二",
+      "snum": "013074",
+      "style": "追",
+      "score": "92.09",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506"
+      }
+    },
+    {
+      "number": 7,
+      "name": "斉藤 樂",
+      "snum": "015690",
+      "style": "逃",
+      "score": "103.19",
+      "back": 7,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612194506"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      6
+    ],
+    [
+      7,
+      2,
+      5
+    ],
+    [
+      4,
+      3
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612194506"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-19T04:56:09.564Z",
+  "lineUpdatedAt": "2026-12-19T04:56:09.564Z"
+}

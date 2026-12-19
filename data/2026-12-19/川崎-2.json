@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-19",
+  "venue": "川崎",
+  "race": 2,
+  "raceId": "202612193402",
+  "riders": [
+    {
+      "number": 1,
+      "name": "平野 想真",
+      "snum": "015715",
+      "style": "逃",
+      "score": "104.92",
+      "back": 14,
+      "start": 9,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402"
+      }
+    },
+    {
+      "number": 2,
+      "name": "野口 裕史",
+      "snum": "015169",
+      "style": "逃",
+      "score": "99.85",
+      "back": 24,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402"
+      }
+    },
+    {
+      "number": 3,
+      "name": "長島 大介",
+      "snum": "014507",
+      "style": "両",
+      "score": "109.56",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402"
+      }
+    },
+    {
+      "number": 4,
+      "name": "稲葉 一真",
+      "snum": "014825",
+      "style": "追",
+      "score": "97.59",
+      "back": 0,
+      "start": 7,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402"
+      }
+    },
+    {
+      "number": 5,
+      "name": "福田 稔希",
+      "snum": "015794",
+      "style": "逃",
+      "score": "105.04",
+      "back": 9,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402"
+      }
+    },
+    {
+      "number": 6,
+      "name": "角田 光",
+      "snum": "015786",
+      "style": "逃",
+      "score": "92.71",
+      "back": 8,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402"
+      }
+    },
+    {
+      "number": 7,
+      "name": "小川 賢人",
+      "snum": "014956",
+      "style": "両",
+      "score": "98.14",
+      "back": 1,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402"
+      }
+    },
+    {
+      "number": 8,
+      "name": "坂本 周作",
+      "snum": "014982",
+      "style": "逃",
+      "score": "95.78",
+      "back": 10,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402"
+      }
+    },
+    {
+      "number": 9,
+      "name": "岡本 総",
+      "snum": "014996",
+      "style": "追",
+      "score": "107.38",
+      "back": 0,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193402"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      9
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      7
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "KEIRIN.JP",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612193402"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-19T04:55:45.472Z"
+}

@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-19",
+  "venue": "川崎",
+  "race": 6,
+  "raceId": "202612193406",
+  "riders": [
+    {
+      "number": 1,
+      "name": "三谷 将太",
+      "snum": "014252",
+      "style": "追",
+      "score": "110.42",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406"
+      }
+    },
+    {
+      "number": 2,
+      "name": "松本 憲斗",
+      "snum": "015570",
+      "style": "逃",
+      "score": "97.61",
+      "back": 2,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406"
+      }
+    },
+    {
+      "number": 3,
+      "name": "一戸 康宏",
+      "snum": "014863",
+      "style": "両",
+      "score": "102.50",
+      "back": 3,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406"
+      }
+    },
+    {
+      "number": 4,
+      "name": "鈴木 浩太",
+      "snum": "015525",
+      "style": "逃",
+      "score": "97.38",
+      "back": 22,
+      "start": 7,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406"
+      }
+    },
+    {
+      "number": 5,
+      "name": "本郷 雄三",
+      "snum": "014786",
+      "style": "両",
+      "score": "100.72",
+      "back": 1,
+      "start": 10,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406"
+      }
+    },
+    {
+      "number": 6,
+      "name": "高原 仁志",
+      "snum": "013741",
+      "style": "追",
+      "score": "95.60",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406"
+      }
+    },
+    {
+      "number": 7,
+      "name": "中釜 章成",
+      "snum": "015272",
+      "style": "逃",
+      "score": "110.43",
+      "back": 4,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406"
+      }
+    },
+    {
+      "number": 8,
+      "name": "成清 貴之",
+      "snum": "012813",
+      "style": "追",
+      "score": "95.69",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406"
+      }
+    },
+    {
+      "number": 9,
+      "name": "木暮 安由",
+      "snum": "014222",
+      "style": "追",
+      "score": "103.00",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612193406"
+      }
+    }
+  ],
+  "lines": [
+    [
+      7,
+      1,
+      6
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      3,
+      9
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "KEIRIN.JP",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612193406"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-19T04:55:49.428Z"
+}

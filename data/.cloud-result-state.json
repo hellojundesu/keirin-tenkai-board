@@ -19454,7 +19454,7 @@
         "202612088101": {
           "status": "not_published",
           "error": "cancelled page race identity mismatch",
-          "updated_at": "2026-12-18T23:06:58.632919Z"
+          "updated_at": "2026-12-19T22:30:35.156047Z"
         },
         "202612088102": {
           "status": "complete",
@@ -19602,10 +19602,10 @@
           "skipped_complete": 59,
           "cancelled": 0
         },
-        "generated_at": "2026-12-18T23:06:58.632957Z",
+        "generated_at": "2026-12-19T22:30:35.156102Z",
         "publishable_records": 0
       },
-      "updated_at": "2026-12-18T23:06:58.632961Z"
+      "updated_at": "2026-12-19T22:30:35.156106Z"
     },
     "2026-12-09": {
       "races": {
@@ -24972,6 +24972,537 @@
         "publishable_records": 180
       },
       "updated_at": "2026-12-18T23:06:50.570254Z"
+    },
+    "2026-12-19": {
+      "races": {
+        "202612192601": {
+          "status": "complete",
+          "source_html_sha256": "a6e9eec4f8c520120e6d25f390020dfe24bd2d0e6630472e7bf33d4a889a5014",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:15.870228Z"
+        },
+        "202612192602": {
+          "status": "complete",
+          "source_html_sha256": "c58aba9a2ad92a88aa59092c8db4480d79facda8bc567a6b532d842a4db31720",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:16.867029Z"
+        },
+        "202612192603": {
+          "status": "complete",
+          "source_html_sha256": "4e59ce6559d8d82d55c90ee65e5352a11ea07fa8e5a0063b0e4f5fb643d8e609",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:18.051592Z"
+        },
+        "202612192604": {
+          "status": "complete",
+          "source_html_sha256": "090ddca286c52ccfe41d6b51c9c515ff73a5686223bb8cf97e11ae260a0c9f97",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:19.026301Z"
+        },
+        "202612192605": {
+          "status": "complete",
+          "source_html_sha256": "7c1741bb50b7f1f49d5a547d1aa827fa4dcc22eae447e14c2d6c630b7206de80",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:19.903537Z"
+        },
+        "202612192606": {
+          "status": "complete",
+          "source_html_sha256": "a2ccc245888421f3173e648b8699dcae45ef4c6f6b800f8cc0b9029f96e982b9",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:20.886328Z"
+        },
+        "202612192607": {
+          "status": "complete",
+          "source_html_sha256": "97577b56121f121ad53d8524eab74348ff6d36ceee8a719b2d5eb5e3ef758fde",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:21.917673Z"
+        },
+        "202612192608": {
+          "status": "complete",
+          "source_html_sha256": "f29f0b8fafa8ba65030c4b76b281fcdd663874cda41ac22b66d020597fa0bdf5",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:22.876207Z"
+        },
+        "202612192609": {
+          "status": "complete",
+          "source_html_sha256": "84e88e47fa771f122e3a8293b83cee3ddb2939ebe2e8dbf2482cb9f3356ed691",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:23.897306Z"
+        },
+        "202612192610": {
+          "status": "complete",
+          "source_html_sha256": "97de830fd264f766f8a10e395eba3281ae9c566d6db90f898b00312657ae5b39",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:24.875931Z"
+        },
+        "202612192611": {
+          "status": "complete",
+          "source_html_sha256": "b2d2ba04729d444c6fcfea91fd20f11bffe2735372431ceea27e62ff6001b474",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:26.024523Z"
+        },
+        "202612192801": {
+          "status": "complete",
+          "source_html_sha256": "58c7a594b07a412c32fb2a53ea00b66e508db31f6463ad8cd57679ec39bedbf2",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:26.878812Z"
+        },
+        "202612192802": {
+          "status": "complete",
+          "source_html_sha256": "0a26749a836483579f871603c2aa54eb3336b3db97ace61ede3d7a9c75c31d1e",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:27.861457Z"
+        },
+        "202612192803": {
+          "status": "complete",
+          "source_html_sha256": "980e623162a3969b7bf1fd7e84f2f53752f95ffa8dcdc6ff82f1a75e1bef244f",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:29.170787Z"
+        },
+        "202612192804": {
+          "status": "complete",
+          "source_html_sha256": "374cea94f6c39a537af3410c7f4fb6519c6a2a93d09598a6707f3ca08e5a9eeb",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:29.885874Z"
+        },
+        "202612192805": {
+          "status": "complete",
+          "source_html_sha256": "00780b10ff481ca64e12206eaec48221a76de73897bd082133c6f46ca8592bed",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:30.882123Z"
+        },
+        "202612192806": {
+          "status": "complete",
+          "source_html_sha256": "a8dee52904bbfea268f91cc477939cd3a5bf1a30903913092e358539817bec92",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:31.913550Z"
+        },
+        "202612192807": {
+          "status": "complete",
+          "source_html_sha256": "d6bf524d450dfddaabd9054c3687ac3b0c4753b8a1d39ccaf1d2912507aa732b",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:32.857107Z"
+        },
+        "202612192808": {
+          "status": "complete",
+          "source_html_sha256": "e8cd28d02084dec9b55174cfa2c87753a5d0c192048361aeb5b5e5bb8e60171f",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:33.858198Z"
+        },
+        "202612192809": {
+          "status": "complete",
+          "source_html_sha256": "adbf811e5d14d5ed23a91b0d04e54d81f1312905959a6f6218ea8cf4bf2e2f56",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:34.869073Z"
+        },
+        "202612192810": {
+          "status": "complete",
+          "source_html_sha256": "978089d5ebec4ab45efc17613b4e601b7aa5b545bc598a6740ecef4db054025b",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:35.890504Z"
+        },
+        "202612192811": {
+          "status": "complete",
+          "source_html_sha256": "60b10fe6a1bd0e11c9dcaedd8ac90e313caf2b5f6c386c9090fdbcde787972f0",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:36.894589Z"
+        },
+        "202612192812": {
+          "status": "complete",
+          "source_html_sha256": "4de2284980382bbf3397d59aa392dc67a0fa8f510d33bd1bf5f6f4b896fe5769",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:37.858602Z"
+        },
+        "202612193401": {
+          "status": "complete",
+          "source_html_sha256": "eca5f770820f96d2740d423ae7664a8efcac624cbd64d3fdcebe8793807074ef",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:38.845217Z"
+        },
+        "202612193402": {
+          "status": "complete",
+          "source_html_sha256": "0598b62817156d867e607fba77cd4889fd7556e676ee7c40c18f2ece8f09a8e4",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:39.927224Z"
+        },
+        "202612193403": {
+          "status": "complete",
+          "source_html_sha256": "701d9367ddc02add4ef84acc7b9926c8fee1adf9dd664328efe93618b1016a63",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:40.850496Z"
+        },
+        "202612193404": {
+          "status": "complete",
+          "source_html_sha256": "b1a00b9093848d23c9ad9d0b464b054758af35412448b57c0c06d8b653e7be84",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:41.905119Z"
+        },
+        "202612193405": {
+          "status": "complete",
+          "source_html_sha256": "5d720c79a663afe321345f811725126b6afe8c35d9f975a5a8b7776d31fe93d7",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:42.866122Z"
+        },
+        "202612193406": {
+          "status": "complete",
+          "source_html_sha256": "7ec3108f699f69d15e0b92e6378b9b5a2c057f6137fa8d1893b2e6a7d607d9b8",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:43.873903Z"
+        },
+        "202612193407": {
+          "status": "complete",
+          "source_html_sha256": "9b45f584ea231301c834513d178e623d2ed62a39eac949e89b4375652d235096",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:44.941708Z"
+        },
+        "202612193408": {
+          "status": "complete",
+          "source_html_sha256": "948ddd8e85a34074a0f44e445a8d92544084f151b2eb7e2514f2f38a4ec99b6b",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:45.958799Z"
+        },
+        "202612193409": {
+          "status": "complete",
+          "source_html_sha256": "75e6bd5ee8c29ce93ea236eed081f2c84db674973be653b361fabd9d81ea5230",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:46.917491Z"
+        },
+        "202612193410": {
+          "status": "complete",
+          "source_html_sha256": "37f6040ba4726030af7735bfb9e02b785af93a4ab7054159f9d11169aa0cce96",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:47.895836Z"
+        },
+        "202612193411": {
+          "status": "complete",
+          "source_html_sha256": "13511ef7d4803c94c58a0b644f8cd6eadb86978085e9ff0fe787d79fc6c75f61",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:49.013510Z"
+        },
+        "202612193412": {
+          "status": "complete",
+          "source_html_sha256": "4c5463b39534cb2c3ef0027d268645e7bc93097ce40cc7c5e27b65a82a885724",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:49.892609Z"
+        },
+        "202612194401": {
+          "status": "complete",
+          "source_html_sha256": "9efffac99056de1083c056e8d9e5a95ab5d406a00d03fa46ce6d9e0850f5889c",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:50.869905Z"
+        },
+        "202612194402": {
+          "status": "complete",
+          "source_html_sha256": "ea9f0d5470b08c4d2a1ad21a2339116039e4ce752f22becb22192b610255e170",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:51.874987Z"
+        },
+        "202612194403": {
+          "status": "complete",
+          "source_html_sha256": "ddd43492b4d996f57881eef176f655b2704e1a21bfb8e24f39de8f448d64f63e",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:52.839401Z"
+        },
+        "202612194404": {
+          "status": "complete",
+          "source_html_sha256": "f48107e209c8203879b156167275b6f1a5885638bc5cb5b4a8a6527c0c8718ec",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:53.919243Z"
+        },
+        "202612194405": {
+          "status": "complete",
+          "source_html_sha256": "f80252882ee959f40a97ef302530d8d73295f713383797e1b70e1ec138c4f3e0",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:54.898569Z"
+        },
+        "202612194406": {
+          "status": "complete",
+          "source_html_sha256": "c28b18a485e0022ef1afe5efcba960f0e296e0a30f02c1eb72222e2b78edbf63",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:55.895832Z"
+        },
+        "202612194407": {
+          "status": "complete",
+          "source_html_sha256": "77ff8853fa21a0126238a7b43eb0c37fd82eb319332c5484b6595f22f1ef91d5",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:56.870988Z"
+        },
+        "202612194408": {
+          "status": "complete",
+          "source_html_sha256": "80a53799c187d79a33b8d3d0e83836961e867828d3168fba683ceafa2c62d424",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:58.117101Z"
+        },
+        "202612194409": {
+          "status": "complete",
+          "source_html_sha256": "cd61745fd2c363a9b58233b927c3f8971f5be43130926be35a6ac5cb84b6c26f",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:58.860591Z"
+        },
+        "202612194501": {
+          "status": "complete",
+          "source_html_sha256": "0975d1783c8b46feff81a2d63d91072e302fe602707ef7334fc57b4fa3917b8d",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:29:59.912737Z"
+        },
+        "202612194502": {
+          "status": "complete",
+          "source_html_sha256": "804467251fa11cd231bdc057eebb0eea4a4f182048d9b4c82f96304c9121e32a",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:00.872656Z"
+        },
+        "202612194503": {
+          "status": "complete",
+          "source_html_sha256": "efcc26befcaad9f57c26f4c9bd594c660c1f4aaad7859afc6769491c75c560e6",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:02.210680Z"
+        },
+        "202612194504": {
+          "status": "complete",
+          "source_html_sha256": "2d516c14a6f8b880bcbf9e005fc9d50649276604d0e9567bda6298bab379cefc",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:02.897891Z"
+        },
+        "202612194505": {
+          "status": "complete",
+          "source_html_sha256": "9bb38181632923c112b7fc96d0834f4c0e7daa00362fc5c4d730f5d569ef0dda",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:03.953279Z"
+        },
+        "202612194506": {
+          "status": "complete",
+          "source_html_sha256": "8126464e7d2c2026464386b7c1bd5a6104939603d70751df541b14b6c6276bf9",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:04.883121Z"
+        },
+        "202612194507": {
+          "status": "complete",
+          "source_html_sha256": "2e9fb196f46a226a6c133b9a31a29d6e70a4bc7f1ea6be0e74403821ec26411c",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:05.847170Z"
+        },
+        "202612194508": {
+          "status": "complete",
+          "source_html_sha256": "2b31b3d7fedf9f0dbbc5e3c9c07d57203dd55f19e8fabfe4c96ed174ce399d26",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:06.852972Z"
+        },
+        "202612194509": {
+          "status": "complete",
+          "source_html_sha256": "2060a722070146cb8209fd776c392e159f302f5439c4d2fb8d9699508a774c5b",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:07.846867Z"
+        },
+        "202612194510": {
+          "status": "complete",
+          "source_html_sha256": "bed2fdce656d9c4b3e41e742fe065478628c429527bd0508b59c981573d778ad",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:08.896049Z"
+        },
+        "202612194511": {
+          "status": "complete",
+          "source_html_sha256": "1b4e4409e63a150449c13e9bdda659f901882483e72463a4f3f7d63c0ecea988",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:09.886097Z"
+        },
+        "202612194512": {
+          "status": "complete",
+          "source_html_sha256": "0bea21dafe27c20b1dc647869bc4afe85919a7d2b96dd3ae813ca4b89df3d7c9",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:10.863204Z"
+        },
+        "202612197501": {
+          "status": "complete",
+          "source_html_sha256": "ebaa19792114ed2be87b9987a36104a8289d4021cbc5eeecfa22b0fd66131063",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:11.873606Z"
+        },
+        "202612197502": {
+          "status": "complete",
+          "source_html_sha256": "54e77d646d9c254216a6b4dc613c342ab269d00808974957f45093531dbd516a",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:12.853913Z"
+        },
+        "202612197503": {
+          "status": "complete",
+          "source_html_sha256": "fe67ec85fffdf923946df53ee0f53798b78681528d2b4528b83df21d4fe5a2bd",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:13.879242Z"
+        },
+        "202612197504": {
+          "status": "complete",
+          "source_html_sha256": "a311b5f7460d21b410e8fd76e31862ce594934fbbffc4e18eab14fccd2828503",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:14.965974Z"
+        },
+        "202612197505": {
+          "status": "complete",
+          "source_html_sha256": "0772b0ccf19fc215ae0f822a0d5dbf91423ba8768f2822b7f5b1aa8e68bbe450",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:15.902269Z"
+        },
+        "202612197506": {
+          "status": "complete",
+          "source_html_sha256": "5292aa646bf41273873aa67fb9a5d04b5a13c9dab0555c924e9b40608288a034",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:16.897303Z"
+        },
+        "202612197507": {
+          "status": "complete",
+          "source_html_sha256": "29493720a643420d3735f1ebb1ef591378a7dfbbfbcb8b0b3e7e153fa804a613",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:17.885709Z"
+        },
+        "202612198501": {
+          "status": "complete",
+          "source_html_sha256": "d4f632273572944ecb7fe2983bc745b8349926c3ab7b86b6a606a707d492e154",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:18.877108Z"
+        },
+        "202612198502": {
+          "status": "complete",
+          "source_html_sha256": "acf0e660cc52b03bf5a3e797457a54da59bccd824a2338b523e12cf1000d7102",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:20.077261Z"
+        },
+        "202612198503": {
+          "status": "complete",
+          "source_html_sha256": "a3015e133bc7675ec9dfcf6dd9f43e167ef0967a1d6f2b4834a24ec3ebeabff2",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:20.892430Z"
+        },
+        "202612198504": {
+          "status": "complete",
+          "source_html_sha256": "008a77971083684c9847fa0e2b3e64c2c1ebbd965f35420684339546662bf5ff",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:21.894413Z"
+        },
+        "202612198505": {
+          "status": "complete",
+          "source_html_sha256": "862be5eebec8339ff0127467abb6a5d8c27541a54be22fd137ec1d90078d8857",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:22.918288Z"
+        },
+        "202612198506": {
+          "status": "complete",
+          "source_html_sha256": "67284a91d6a6cf0c5203ba6372d6b0adacc63b0cf9f9238a002d07c75948ee9c",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:23.904071Z"
+        },
+        "202612198507": {
+          "status": "complete",
+          "source_html_sha256": "85428d846ba71c4bd0cb5a9fcf9b4d6ab561b551dc6e0f6f23f887971ea0c51d",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:24.887721Z"
+        },
+        "202612198508": {
+          "status": "complete",
+          "source_html_sha256": "b2162b79e2ba213ec42683ca5e939b2642a95b62f723681cbca6fa97413b514a",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:25.873407Z"
+        },
+        "202612198509": {
+          "status": "complete",
+          "source_html_sha256": "7e2e2974a84d6ef4eb1ba11551f35267f3dc570f55045d6f04a3e106ea21ad7d",
+          "missing_bet_types": [],
+          "updated_at": "2026-12-19T22:30:26.855314Z"
+        }
+      },
+      "manifest": {
+        "schema_version": 1,
+        "race_date": "2026-12-19",
+        "generation_id": "324c772a534e8147b54041be79f3b5e856d12d2992cfe28e4370b4a16dc9db56",
+        "generation_status": "complete",
+        "expected_race_ids": [
+          "202612192601",
+          "202612192602",
+          "202612192603",
+          "202612192604",
+          "202612192605",
+          "202612192606",
+          "202612192607",
+          "202612192608",
+          "202612192609",
+          "202612192610",
+          "202612192611",
+          "202612192801",
+          "202612192802",
+          "202612192803",
+          "202612192804",
+          "202612192805",
+          "202612192806",
+          "202612192807",
+          "202612192808",
+          "202612192809",
+          "202612192810",
+          "202612192811",
+          "202612192812",
+          "202612193401",
+          "202612193402",
+          "202612193403",
+          "202612193404",
+          "202612193405",
+          "202612193406",
+          "202612193407",
+          "202612193408",
+          "202612193409",
+          "202612193410",
+          "202612193411",
+          "202612193412",
+          "202612194401",
+          "202612194402",
+          "202612194403",
+          "202612194404",
+          "202612194405",
+          "202612194406",
+          "202612194407",
+          "202612194408",
+          "202612194409",
+          "202612194501",
+          "202612194502",
+          "202612194503",
+          "202612194504",
+          "202612194505",
+          "202612194506",
+          "202612194507",
+          "202612194508",
+          "202612194509",
+          "202612194510",
+          "202612194511",
+          "202612194512",
+          "202612197501",
+          "202612197502",
+          "202612197503",
+          "202612197504",
+          "202612197505",
+          "202612197506",
+          "202612197507",
+          "202612198501",
+          "202612198502",
+          "202612198503",
+          "202612198504",
+          "202612198505",
+          "202612198506",
+          "202612198507",
+          "202612198508",
+          "202612198509"
+        ],
+        "expected_race_hash": "359b9697d9335a15d47b38926f1357c275de53675f92138cde31ad5cd82b5cbd",
+        "counts": {
+          "expected": 72,
+          "complete": 72,
+          "not_due": 0,
+          "not_published": 0,
+          "fetch_failed": 0,
+          "parse_failed": 0,
+          "partial_payout": 0,
+          "skipped_complete": 0,
+          "cancelled": 0
+        },
+        "generated_at": "2026-12-19T22:30:26.855331Z",
+        "publishable_records": 216
+      },
+      "updated_at": "2026-12-19T22:30:26.855335Z"
     }
   }
 }

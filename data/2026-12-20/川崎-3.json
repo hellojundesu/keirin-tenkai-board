@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-20",
+  "venue": "川崎",
+  "race": 3,
+  "raceId": "202612203403",
+  "riders": [
+    {
+      "number": 1,
+      "name": "小川 三士郎",
+      "snum": "015837",
+      "style": "逃",
+      "score": "98.83",
+      "back": 9,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403"
+      }
+    },
+    {
+      "number": 2,
+      "name": "青森 伸也",
+      "snum": "013829",
+      "style": "追",
+      "score": "100.27",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403"
+      }
+    },
+    {
+      "number": 3,
+      "name": "稲葉 一真",
+      "snum": "014825",
+      "style": "追",
+      "score": "97.59",
+      "back": 0,
+      "start": 7,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403"
+      }
+    },
+    {
+      "number": 4,
+      "name": "内田 玄希",
+      "snum": "014372",
+      "style": "追",
+      "score": "96.70",
+      "back": 0,
+      "start": 12,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403"
+      }
+    },
+    {
+      "number": 5,
+      "name": "大川 龍二",
+      "snum": "014182",
+      "style": "両",
+      "score": "104.17",
+      "back": 1,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403"
+      }
+    },
+    {
+      "number": 6,
+      "name": "望月 湧世",
+      "snum": "015713",
+      "style": "逃",
+      "score": "94.76",
+      "back": 8,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403"
+      }
+    },
+    {
+      "number": 7,
+      "name": "安倍 大成",
+      "snum": "015609",
+      "style": "逃",
+      "score": "101.23",
+      "back": 11,
+      "start": 7,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403"
+      }
+    },
+    {
+      "number": 8,
+      "name": "後藤 悠",
+      "snum": "015325",
+      "style": "逃",
+      "score": "95.52",
+      "back": 7,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403"
+      }
+    },
+    {
+      "number": 9,
+      "name": "西田 雅志",
+      "snum": "013498",
+      "style": "追",
+      "score": "100.63",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612203403"
+      }
+    }
+  ],
+  "lines": [
+    [
+      7,
+      4
+    ],
+    [
+      1,
+      5,
+      9
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      6,
+      3
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "KEIRIN.JP",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612203403"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-20T04:45:11.470Z"
+}

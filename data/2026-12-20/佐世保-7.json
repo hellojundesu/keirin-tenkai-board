@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-20",
+  "venue": "佐世保",
+  "race": 7,
+  "raceId": "202612208507",
+  "riders": [
+    {
+      "number": 1,
+      "name": "椎名 俊介",
+      "snum": "015878",
+      "style": "逃",
+      "score": "93.00",
+      "back": 11,
+      "start": 9,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507"
+      }
+    },
+    {
+      "number": 2,
+      "name": "上原 龍",
+      "snum": "014454",
+      "style": "追",
+      "score": "92.56",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507"
+      }
+    },
+    {
+      "number": 3,
+      "name": "田中 孝彦",
+      "snum": "014164",
+      "style": "追",
+      "score": "88.07",
+      "back": 0,
+      "start": 7,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507"
+      }
+    },
+    {
+      "number": 4,
+      "name": "近藤 修康",
+      "snum": "012380",
+      "style": "追",
+      "score": "86.87",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507"
+      }
+    },
+    {
+      "number": 5,
+      "name": "土井 慎二",
+      "snum": "015918",
+      "style": "逃",
+      "score": "85.04",
+      "back": 12,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507"
+      }
+    },
+    {
+      "number": 6,
+      "name": "下野 義城",
+      "snum": "015379",
+      "style": "逃",
+      "score": "83.50",
+      "back": 4,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507"
+      }
+    },
+    {
+      "number": 7,
+      "name": "鳥海 創",
+      "snum": "015705",
+      "style": "逃",
+      "score": "78.90",
+      "back": 9,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612208507"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      2
+    ],
+    [
+      6
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      5,
+      4
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "KEIRIN.JP",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612208507"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-20T04:45:58.266Z"
+}

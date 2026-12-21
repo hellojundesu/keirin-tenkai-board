@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-21",
+  "venue": "奈良",
+  "race": 5,
+  "raceId": "202612215305",
+  "riders": [
+    {
+      "number": 1,
+      "name": "落合 達彦",
+      "snum": "014528",
+      "style": "追",
+      "score": "86.73",
+      "back": 0,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305"
+      }
+    },
+    {
+      "number": 2,
+      "name": "上田 隼",
+      "snum": "014597",
+      "style": "追",
+      "score": "86.32",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305"
+      }
+    },
+    {
+      "number": 3,
+      "name": "泉谷 直哉",
+      "snum": "014402",
+      "style": "追",
+      "score": "85.64",
+      "back": 0,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305"
+      }
+    },
+    {
+      "number": 4,
+      "name": "堀 政美",
+      "snum": "012164",
+      "style": "追",
+      "score": "83.84",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305"
+      }
+    },
+    {
+      "number": 5,
+      "name": "鮫島 康治",
+      "snum": "015187",
+      "style": "逃",
+      "score": "83.81",
+      "back": 4,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305"
+      }
+    },
+    {
+      "number": 6,
+      "name": "梅田 加津也",
+      "snum": "015526",
+      "style": "逃",
+      "score": "82.25",
+      "back": 7,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305"
+      }
+    },
+    {
+      "number": 7,
+      "name": "太田 雅之",
+      "snum": "013784",
+      "style": "追",
+      "score": "78.17",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612215305"
+      }
+    }
+  ],
+  "lines": [
+    [
+      6,
+      1,
+      4
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      5,
+      3
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "KEIRIN.JP",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612215305"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-21T05:18:22.156Z"
+}

@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-22",
+  "venue": "宇都宮",
+  "race": 7,
+  "raceId": "202612222407",
+  "riders": [
+    {
+      "number": 1,
+      "name": "照井 力斗",
+      "snum": "015600",
+      "style": "逃",
+      "score": "85.18",
+      "back": 5,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407"
+      }
+    },
+    {
+      "number": 2,
+      "name": "土井 勲",
+      "snum": "013494",
+      "style": "追",
+      "score": "82.24",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407"
+      }
+    },
+    {
+      "number": 3,
+      "name": "小坂 丈",
+      "snum": "015603",
+      "style": "逃",
+      "score": "87.96",
+      "back": 15,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407"
+      }
+    },
+    {
+      "number": 4,
+      "name": "栗田 貴徳",
+      "snum": "014331",
+      "style": "追",
+      "score": "88.68",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407"
+      }
+    },
+    {
+      "number": 5,
+      "name": "荻野 哲",
+      "snum": "012963",
+      "style": "追",
+      "score": "83.61",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407"
+      }
+    },
+    {
+      "number": 6,
+      "name": "伊藤 大理",
+      "snum": "013690",
+      "style": "追",
+      "score": "80.58",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407"
+      }
+    },
+    {
+      "number": 7,
+      "name": "橋本 陸",
+      "snum": "015652",
+      "style": "逃",
+      "score": "88.17",
+      "back": 13,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612222407"
+      }
+    }
+  ],
+  "lines": [
+    [
+      3,
+      6
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      7,
+      4,
+      2
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612222407"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-22T06:33:32.167Z",
+  "lineUpdatedAt": "2026-12-22T06:33:32.167Z"
+}

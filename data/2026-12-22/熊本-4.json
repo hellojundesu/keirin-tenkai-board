@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-22",
+  "venue": "熊本",
+  "race": 4,
+  "raceId": "202612228704",
+  "riders": [
+    {
+      "number": 1,
+      "name": "志田 愛希飛",
+      "snum": "015821",
+      "style": "逃",
+      "score": "94.60",
+      "back": 20,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704"
+      }
+    },
+    {
+      "number": 2,
+      "name": "高井 流星",
+      "snum": "015277",
+      "style": "逃",
+      "score": "89.71",
+      "back": 15,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704"
+      }
+    },
+    {
+      "number": 3,
+      "name": "小林 申太",
+      "snum": "014859",
+      "style": "両",
+      "score": "86.13",
+      "back": 8,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704"
+      }
+    },
+    {
+      "number": 4,
+      "name": "舘 泰守",
+      "snum": "013330",
+      "style": "追",
+      "score": "88.29",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704"
+      }
+    },
+    {
+      "number": 5,
+      "name": "村上 竜馬",
+      "snum": "015375",
+      "style": "逃",
+      "score": "92.05",
+      "back": 2,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704"
+      }
+    },
+    {
+      "number": 6,
+      "name": "三浦 稔希",
+      "snum": "013041",
+      "style": "追",
+      "score": "83.40",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704"
+      }
+    },
+    {
+      "number": 7,
+      "name": "井上 雄三",
+      "snum": "013932",
+      "style": "追",
+      "score": "85.15",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612228704"
+      }
+    }
+  ],
+  "lines": [
+    [
+      3,
+      7
+    ],
+    [
+      1,
+      4,
+      6
+    ],
+    [
+      2,
+      5
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612228704"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-22T06:33:18.496Z",
+  "lineUpdatedAt": "2026-12-22T06:33:18.496Z"
+}

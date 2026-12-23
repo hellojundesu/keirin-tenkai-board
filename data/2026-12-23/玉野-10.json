@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-23",
+  "venue": "玉野",
+  "race": 10,
+  "raceId": "202612236110",
+  "riders": [
+    {
+      "number": 1,
+      "name": "大石 剣士",
+      "snum": "015096",
+      "style": "逃",
+      "score": "104.85",
+      "back": 9,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110"
+      }
+    },
+    {
+      "number": 2,
+      "name": "長屋 秀明",
+      "snum": "015448",
+      "style": "逃",
+      "score": "95.52",
+      "back": 1,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110"
+      }
+    },
+    {
+      "number": 3,
+      "name": "北村 信明",
+      "snum": "014327",
+      "style": "追",
+      "score": "102.00",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110"
+      }
+    },
+    {
+      "number": 4,
+      "name": "土屋 壮登",
+      "snum": "014864",
+      "style": "追",
+      "score": "102.46",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110"
+      }
+    },
+    {
+      "number": 5,
+      "name": "奥村 諭志",
+      "snum": "015191",
+      "style": "両",
+      "score": "94.15",
+      "back": 8,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110"
+      }
+    },
+    {
+      "number": 6,
+      "name": "徳丸 泰教",
+      "snum": "014481",
+      "style": "追",
+      "score": "93.67",
+      "back": 0,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110"
+      }
+    },
+    {
+      "number": 7,
+      "name": "内藤 高裕",
+      "snum": "014511",
+      "style": "追",
+      "score": "97.44",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612236110"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      4,
+      7
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      2,
+      6
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "KEIRIN.JP",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612236110"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-23T05:49:37.343Z"
+}

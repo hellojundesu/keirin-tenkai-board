@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-23",
+  "venue": "熊本",
+  "race": 2,
+  "raceId": "202612238702",
+  "riders": [
+    {
+      "number": 1,
+      "name": "吉成 貴博",
+      "snum": "014637",
+      "style": "追",
+      "score": "80.68",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702"
+      }
+    },
+    {
+      "number": 2,
+      "name": "鈴木 良太",
+      "snum": "013775",
+      "style": "追",
+      "score": "86.11",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702"
+      }
+    },
+    {
+      "number": 3,
+      "name": "橋本 勝弘",
+      "snum": "014037",
+      "style": "追",
+      "score": "81.58",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702"
+      }
+    },
+    {
+      "number": 4,
+      "name": "三浦 生誠",
+      "snum": "015871",
+      "style": "逃",
+      "score": "81.81",
+      "back": 6,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702"
+      }
+    },
+    {
+      "number": 5,
+      "name": "有馬 雄二",
+      "snum": "014094",
+      "style": "追",
+      "score": "79.28",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702"
+      }
+    },
+    {
+      "number": 6,
+      "name": "亀谷 隆一",
+      "snum": "014242",
+      "style": "追",
+      "score": "78.33",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702"
+      }
+    },
+    {
+      "number": 7,
+      "name": "櫻木 雄太",
+      "snum": "015740",
+      "style": "逃",
+      "score": "84.04",
+      "back": 10,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612238702"
+      }
+    }
+  ],
+  "lines": [
+    [
+      7,
+      1,
+      3,
+      5
+    ],
+    [
+      4,
+      2,
+      6
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612238702"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-23T05:49:41.401Z",
+  "lineUpdatedAt": "2026-12-23T05:49:41.401Z"
+}

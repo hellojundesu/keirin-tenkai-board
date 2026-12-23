@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-23",
+  "venue": "熊本",
+  "race": 3,
+  "raceId": "202612238703",
+  "riders": [
+    {
+      "number": 1,
+      "name": "高井 流星",
+      "snum": "015277",
+      "style": "逃",
+      "score": "89.71",
+      "back": 15,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703"
+      }
+    },
+    {
+      "number": 2,
+      "name": "西森 一稀",
+      "snum": "015914",
+      "style": "逃",
+      "score": "92.21",
+      "back": 13,
+      "start": 17,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703"
+      }
+    },
+    {
+      "number": 3,
+      "name": "佐藤 朋也",
+      "snum": "013993",
+      "style": "追",
+      "score": "90.92",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703"
+      }
+    },
+    {
+      "number": 4,
+      "name": "小林 申太",
+      "snum": "014859",
+      "style": "両",
+      "score": "86.13",
+      "back": 8,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703"
+      }
+    },
+    {
+      "number": 5,
+      "name": "四元 慎也",
+      "snum": "013155",
+      "style": "追",
+      "score": "85.36",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703"
+      }
+    },
+    {
+      "number": 6,
+      "name": "三浦 稔希",
+      "snum": "013041",
+      "style": "追",
+      "score": "83.40",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703"
+      }
+    },
+    {
+      "number": 7,
+      "name": "立花 成泰",
+      "snum": "013493",
+      "style": "追",
+      "score": "84.13",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.jp/pc/racelist",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612238703"
+      }
+    }
+  ],
+  "lines": [
+    [
+      2,
+      6
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      5
+    ]
+  ],
+  "source": "KEIRIN.JP / netkeirin",
+  "lineSource": "netkeirin",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.jp/pc/racelist",
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612238703"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-23T05:49:42.103Z",
+  "lineUpdatedAt": "2026-12-23T05:49:42.103Z"
+}

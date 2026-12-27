@@ -19454,7 +19454,7 @@
         "202612088101": {
           "status": "not_published",
           "error": "cancelled page race identity mismatch",
-          "updated_at": "2026-12-26T22:58:17.659114Z"
+          "updated_at": "2026-12-27T23:10:26.501571Z"
         },
         "202612088102": {
           "status": "complete",
@@ -19602,10 +19602,10 @@
           "skipped_complete": 59,
           "cancelled": 0
         },
-        "generated_at": "2026-12-26T22:58:17.659157Z",
+        "generated_at": "2026-12-27T23:10:26.501611Z",
         "publishable_records": 0
       },
-      "updated_at": "2026-12-26T22:58:17.659161Z"
+      "updated_at": "2026-12-27T23:10:26.501614Z"
     },
     "2026-12-09": {
       "races": {
@@ -28863,12 +28863,31 @@
         "counts": {
           "schedule_failed": 1
         },
-        "generated_at": "2026-12-26T22:58:09.490784Z",
+        "generated_at": "2026-12-27T23:10:18.384866Z",
         "publishable_records": 0,
         "error_class": "ValueError",
         "error_summary": "開催場の期待レースが0件です: 61"
       },
-      "updated_at": "2026-12-26T22:58:09.490802Z"
+      "updated_at": "2026-12-27T23:10:18.384897Z"
+    },
+    "2026-12-27": {
+      "races": {},
+      "manifest": {
+        "schema_version": 1,
+        "race_date": "2026-12-27",
+        "generation_id": null,
+        "generation_status": "partial",
+        "day_state": "schedule_failed",
+        "expected_race_ids": [],
+        "counts": {
+          "schedule_failed": 1
+        },
+        "generated_at": "2026-12-27T23:10:08.400907Z",
+        "publishable_records": 0,
+        "error_class": "ValueError",
+        "error_summary": "開催場の期待レースが0件です: 56"
+      },
+      "updated_at": "2026-12-27T23:10:08.400930Z"
     }
   }
 }

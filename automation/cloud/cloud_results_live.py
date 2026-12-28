@@ -191,8 +191,10 @@ def cancelled_payout(source: str, race: dict, observed_at: str, generation_id: s
     title_match=re.search(r'<title[^>]*>(.*?)</title>',source,re.S|re.I)
     title=re.sub(r'\s+','',text_content(title_match[1])) if title_match else ''
     day=dt.date.fromisoformat(race['race_date'])
-    prefix=f"{day.year}年{day.month}月{day.day}日{race['venue_name']}競輪"
-    if not title.startswith(prefix) or not re.search(r'(?<!\d)'+str(race['race_number'])+r'R(?:\D|$)',title):
+    # Public result titles use both "8日" and "08日" for the same date.
+    prefix = re.match(r"^(\d{4})年(\d{1,2})月(\d{1,2})日" + re.escape(f"{race['venue_name']}競輪"), title)
+    if (not prefix or tuple(map(int, prefix.groups())) != (day.year, day.month, day.day)
+            or not re.search(r'(?<!\d)'+str(race['race_number'])+r'R(?:\D|$)',title)):
         raise ValueError('cancelled page race identity mismatch')
     items,missing=parse_payouts(source)
     if missing or len(items)!=5 or any(item['payout_status']!='refunded' for item in items):

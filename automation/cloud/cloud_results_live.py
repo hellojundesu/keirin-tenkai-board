@@ -165,7 +165,7 @@ class LiveHttpProvider:
         raise RuntimeError("fetch failed")
 
 
-def fetch_expected(provider, day: str) -> list[dict[str, Any]]:
+def fetch_expected(provider, day: str, *, unresolved_venues: dict[str, str] | None = None) -> list[dict[str, Any]]:
     compact = day.replace("-", "")
     index = provider.get(f"schedule-index-{compact}", schedule_url(day))
     codes = []
@@ -173,8 +173,25 @@ def fetch_expected(provider, day: str) -> list[dict[str, Any]]:
         if match.group(1) not in codes: codes.append(match.group(1))
     if not codes and re.search(r"開催情報はありません|本日の開催はありません|開催はありません|レースはありません", text_content(index)):
         raise NoRaceDay(day)
-    pages = {code: provider.get(f"schedule-{compact}-{code}", schedule_url(day, code)) for code in codes}
-    return parse_expected_races(index, pages, day)
+    if unresolved_venues is None or not codes:
+        pages = {code: provider.get(f"schedule-{compact}-{code}", schedule_url(day, code)) for code in codes}
+        return parse_expected_races(index, pages, day)
+
+    # A bad or withdrawn venue listing must not suppress independently verified
+    # result facts from other venues, nor make the day look complete.
+    expected = []
+    for code in codes:
+        try:
+            page = provider.get(f"schedule-{compact}-{code}", schedule_url(day, code))
+            expected.extend(parse_expected_races(index, {code: page}, day, only_venues={code}))
+        except AcquisitionStop:
+            raise
+        except (ValueError, KeyError, TimeoutError, urllib.error.URLError) as exc:
+            unresolved_venues[code] = str(exc)[:160]
+    if not expected:
+        details = "; ".join(f"{code}: {reason}" for code, reason in unresolved_venues.items())
+        raise ValueError("全開催場の期待レースを確認できません: " + details)
+    return sorted(expected, key=lambda row: (row["venue_code"], row["race_number"]))
 
 
 def is_due(race: dict[str, Any], now_jst: dt.datetime) -> bool:
@@ -208,8 +225,9 @@ def should_fetch(previous: dict[str, Any] | None, race_date: dt.date, today: dt.
 
 
 def acquire_day(provider, day: str, state: dict[str, Any], *, now_jst: dt.datetime, correction_days: int = 2, force: bool = False, retry_only: bool = False) -> tuple[dict, list[dict]]:
+    unresolved_venues: dict[str, str] = {}
     try:
-        expected = fetch_expected(provider, day)
+        expected = fetch_expected(provider, day, unresolved_venues=unresolved_venues)
     except NoRaceDay:
         expected_hash = hashlib.sha256(b"").hexdigest()
         generation_id = hashlib.sha256(f"result\0{day}\0{expected_hash}".encode()).hexdigest()
@@ -268,13 +286,19 @@ def acquire_day(provider, day: str, state: dict[str, Any], *, now_jst: dt.dateti
             "missing_bet_types": normalized["payout"]["missing_bet_types"], "updated_at": utc_now(),
         }
     due_incomplete = counts["not_published"] + counts["fetch_failed"] + counts["parse_failed"] + counts["partial_payout"]
-    status = "partial" if due_incomplete else ("waiting" if counts["not_due"] else "complete")
+    if unresolved_venues:
+        counts["schedule_unresolved_venues"] = len(unresolved_venues)
+    status = "partial" if due_incomplete or unresolved_venues else ("waiting" if counts["not_due"] else "complete")
     manifest = {
         "schema_version": 1, "race_date": day, "generation_id": generation_id,
         "generation_status": status, "expected_race_ids": [row["race_id"] for row in expected],
         "expected_race_hash": expected_hash, "counts": counts, "generated_at": utc_now(),
         "publishable_records": len(records),
     }
+    if unresolved_venues:
+        manifest.update({"day_state": "schedule_partial",
+                         "unresolved_venues": unresolved_venues,
+                         "expected_race_ids_complete": False})
     day_state.update({"manifest": manifest, "updated_at": utc_now()})
     return manifest, records
 

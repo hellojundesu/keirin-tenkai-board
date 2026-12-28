@@ -5,6 +5,7 @@ import {parseArgs} from 'node:util';
 import {extractRace,extractProfile,extractSupplement,extractSupplementLines,extractNetSchedule,extractNetContext,extractOfficialRaces} from './parsers.mjs';
 import {VENUE_CODES,AcquisitionError,accessStopped,checkOfficialDate,validateRacecard,primaryThenSecondary,scheduleUrl,stageDay,commitDay,failureReport} from './racecard-fallback.mjs';
 import {fillMissingLines} from './fill-lines.mjs';
+import {readNetHtml} from './netkeirin-html.mjs';
 import {resolveTargetDate} from './target-date.mjs';
 
 const {values:options}=parseArgs({options:{venue:{type:'string'},race:{type:'string'},'data-root':{type:'string'},evidence:{type:'string'},schedule:{type:'string'},'target-date':{type:'string'},'lines-only':{type:'boolean',default:false}}});
@@ -134,13 +135,17 @@ const fallbackLog=(label)=>(failure)=>{
 async function netOpen(url){
  if(!netPage){
   netPage=await browser.newPage();await netPage.setJavaScriptEnabled(false);await netPage.setRequestInterception(true);
-  netPage.on('request',request=>{const u=new URL(request.url());if(request.resourceType()==='document'&&u.protocol==='https:'&&u.hostname==='keirin.netkeiba.com')request.continue();else request.abort()});
+  netPage.on('request',request=>request.abort());
  }
  const delay=1000-(Date.now()-lastNetRequest);if(delay>0)await new Promise(r=>setTimeout(r,delay));lastNetRequest=Date.now();
- const response=await netPage.goto(url,{waitUntil:'domcontentloaded',timeout:30000});await checkPage(netPage,response,'netkeirin');
+ // The source can send text/html; charset= with no value. Decode the
+ // original bytes, rather than letting a navigation guess the encoding.
+ const html=await readNetHtml(url);
+ await netPage.setContent(html,{waitUntil:'domcontentloaded',timeout:15000});
+ await checkPage(netPage,{status:()=>200,ok:()=>true},'netkeirin');
 }
 async function netCatalog(){
- if(!netIndex){await netOpen(scheduleUrl(date));netIndex=await netPage.evaluate(extractNetSchedule,{date,known:Object.fromEntries(Object.entries(VENUE_CODES).map(([n,c])=>[c,n]))});await evidence(`${date}-netkeirin-index.html`,netPage)}
+ if(!netIndex){await netOpen(scheduleUrl(date));await evidence(`${date}-netkeirin-index.html`,netPage);netIndex=await netPage.evaluate(extractNetSchedule,{date,known:Object.fromEntries(Object.entries(VENUE_CODES).map(([n,c])=>[c,n]))})}
  return netIndex;
 }
 async function netSchedule(venue){

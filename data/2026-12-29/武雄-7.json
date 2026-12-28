@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-29",
+  "venue": "武雄",
+  "race": 7,
+  "raceId": "202612298407",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "015198",
+      "name": "今村麟太郎",
+      "score": "97.68",
+      "style": "両",
+      "back": 3,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "015651",
+      "name": "中川聖大",
+      "score": "100.09",
+      "style": "逃",
+      "back": 13,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "013726",
+      "name": "川村晃司",
+      "score": "99.30",
+      "style": "両",
+      "back": 1,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "014852",
+      "name": "徳永哲人",
+      "score": "97.79",
+      "style": "両",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "014325",
+      "name": "蓮井祐輝",
+      "score": "94.00",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "013593",
+      "name": "大野悟郎",
+      "score": "0.00",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612298407"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      5
+    ],
+    [
+      3
+    ],
+    [
+      2,
+      4,
+      6
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-28T19:35:29.003Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612298407"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-28T19:35:29.003Z"
+}

@@ -87,15 +87,30 @@ jobs:
         if: github.event_name != 'push' && inputs.mode != 'publish-only' && (github.event.schedule == '0 9 * * *' || steps.existing_complete.outcome != 'success')
         continue-on-error: true
         env:
-          LINES_ONLY: ${{ github.event.schedule == '0 9 * * *' || inputs.mode == 'lines-only' }}
+          EXPLICIT_LINES_ONLY: ${{ inputs.mode == 'lines-only' }}
+          EVENING_SCHEDULE: ${{ github.event_name == 'schedule' && github.event.schedule == '0 9 * * *' }}
           SCHEDULE: ${{ github.event.schedule }}
           TARGET_DATE: ${{ steps.target.outputs.target_date }}
         run: |
+          set -euo pipefail
           SCHEDULE_ARGS=()
           if [ -n "$SCHEDULE" ]; then
             SCHEDULE_ARGS+=(--schedule "$SCHEDULE")
           fi
-          if [ "$LINES_ONLY" = "true" ]; then
+          mode=full
+          if [ "$EXPLICIT_LINES_ONLY" = "true" ]; then
+            mode=lines-only
+          elif [ "$EVENING_SCHEDULE" = "true" ]; then
+            mkdir -p "$RUNNER_TEMP/keirin-evening-check"
+            if python3 automation/cloud/cloud_manifest_audit.py "data/$TARGET_DATE" \
+              --output "$RUNNER_TEMP/keirin-evening-check/completeness.json"; then
+              mode=lines-only
+            else
+              echo "::warning title=当日出走表が未完了::ライン補完ではなく対象日 $TARGET_DATE の全件取得を再試行します。"
+            fi
+          fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+          if [ "$mode" = "lines-only" ]; then
             node automation/scrape.mjs --target-date "$TARGET_DATE" --lines-only "${SCHEDULE_ARGS[@]}"
           else
             node automation/scrape.mjs --target-date "$TARGET_DATE" "${SCHEDULE_ARGS[@]}"
@@ -123,7 +138,7 @@ jobs:
         if: always() && steps.comment_ready.outcome == 'success'
         env:
           TARGET_DATE: ${{ steps.target.outputs.target_date }}
-          ACQUISITION_MODE: ${{ (github.event.schedule == '0 9 * * *' || inputs.mode == 'lines-only') && 'lines-only' || 'full' }}
+          ACQUISITION_MODE: ${{ steps.scrape.outputs.mode || 'full' }}
         run: |
           set -euo pipefail
           python3 -c 'import datetime, os; value=os.environ["TARGET_DATE"]; assert datetime.date.fromisoformat(value).isoformat() == value'

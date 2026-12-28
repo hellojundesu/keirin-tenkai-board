@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-28",
+  "venue": "佐世保",
+  "race": 5,
+  "raceId": "202612288505",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "011451",
+      "name": "重一徳",
+      "score": "69.33",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "015007",
+      "name": "岸川哲也",
+      "score": "75.50",
+      "style": "両",
+      "back": 7,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "013588",
+      "name": "齋藤仁",
+      "score": "69.26",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "016008",
+      "name": "久保田智之",
+      "score": "79.67",
+      "style": "逃",
+      "back": 20,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "014483",
+      "name": "竜門孝宗",
+      "score": "69.10",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "013663",
+      "name": "中野功史",
+      "score": "66.40",
+      "style": "追",
+      "back": 1,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505"
+      }
+    },
+    {
+      "number": 7,
+      "snum": "013061",
+      "name": "小磯知也",
+      "score": "71.19",
+      "style": "追",
+      "back": 0,
+      "start": 7,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612288505"
+      }
+    }
+  ],
+  "lines": [
+    [
+      4,
+      1,
+      6,
+      7,
+      3
+    ],
+    [
+      2,
+      5
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-28T03:16:30.640Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612288505"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-28T03:16:30.640Z"
+}

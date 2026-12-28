@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-28",
+  "venue": "松阪",
+  "race": 3,
+  "raceId": "202612284703",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "015110",
+      "name": "小出慎也",
+      "score": "71.33",
+      "style": "逃",
+      "back": 4,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "013264",
+      "name": "山中貴雄",
+      "score": "71.18",
+      "style": "追",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "013261",
+      "name": "柴田昌樹",
+      "score": "68.24",
+      "style": "追",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "013161",
+      "name": "齋藤和也",
+      "score": "68.19",
+      "style": "追",
+      "back": 3,
+      "start": 15,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "012858",
+      "name": "亀井宏佳",
+      "score": "66.97",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "014010",
+      "name": "長谷川辰徳",
+      "score": "66.87",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612284703"
+      }
+    }
+  ],
+  "lines": [
+    [
+      4,
+      5,
+      6
+    ],
+    [
+      1,
+      2,
+      3
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-28T03:15:37.623Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612284703"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-28T03:15:37.623Z"
+}

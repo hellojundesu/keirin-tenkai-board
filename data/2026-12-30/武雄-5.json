@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-30",
+  "venue": "武雄",
+  "race": 5,
+  "raceId": "202612308405",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "013798",
+      "name": "木村直隆",
+      "score": "99.50",
+      "style": "追",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "014043",
+      "name": "中園和剛",
+      "score": "95.11",
+      "style": "追",
+      "back": 0,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "014750",
+      "name": "今藤康裕",
+      "score": "95.16",
+      "style": "追",
+      "back": 0,
+      "start": 9,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "013514",
+      "name": "山口貴嗣",
+      "score": "99.71",
+      "style": "追",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "015651",
+      "name": "中川聖大",
+      "score": "100.09",
+      "style": "逃",
+      "back": 13,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "013204",
+      "name": "佐野梅一",
+      "score": "90.97",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612308405"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      6
+    ],
+    [
+      3
+    ],
+    [
+      5,
+      4,
+      2
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-29T16:53:06.631Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612308405"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-29T16:53:06.631Z"
+}

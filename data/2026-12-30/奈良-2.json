@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-30",
+  "venue": "奈良",
+  "race": 2,
+  "raceId": "202612305302",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "014603",
+      "name": "佐野洋継",
+      "score": "79.91",
+      "style": "両",
+      "back": 0,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "012971",
+      "name": "小川将人",
+      "score": "83.18",
+      "style": "追",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "015567",
+      "name": "北川大成",
+      "score": "78.79",
+      "style": "逃",
+      "back": 2,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "014094",
+      "name": "有馬雄二",
+      "score": "79.04",
+      "style": "追",
+      "back": 0,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "015010",
+      "name": "吉川嘉斗",
+      "score": "87.96",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "013896",
+      "name": "安東英博",
+      "score": "84.54",
+      "style": "追",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612305302"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      4
+    ],
+    [
+      5
+    ],
+    [
+      2
+    ],
+    [
+      3,
+      6
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-29T16:53:44.260Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612305302"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-29T16:53:44.260Z"
+}

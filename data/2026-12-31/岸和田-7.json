@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-31",
+  "venue": "岸和田",
+  "race": 7,
+  "raceId": "202612315607",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "014182",
+      "name": "大川龍二",
+      "score": "103.71",
+      "style": "両",
+      "back": 1,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "012669",
+      "name": "伊藤正樹",
+      "score": "100.89",
+      "style": "追",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "013357",
+      "name": "近藤誠二",
+      "score": "96.55",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "012972",
+      "name": "金子貴志",
+      "score": "87.62",
+      "style": "追",
+      "back": 1,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "015453",
+      "name": "下井竜",
+      "score": "96.32",
+      "style": "逃",
+      "back": 6,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "015725",
+      "name": "青木瑞樹",
+      "score": "100.50",
+      "style": "逃",
+      "back": 14,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315607"
+      }
+    }
+  ],
+  "lines": [
+    [
+      6,
+      1,
+      3
+    ],
+    [
+      5,
+      2,
+      4
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-30T16:42:15.192Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612315607"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-30T16:42:15.192Z"
+}

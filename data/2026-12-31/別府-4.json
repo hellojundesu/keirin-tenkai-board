@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-31",
+  "venue": "別府",
+  "race": 4,
+  "raceId": "202612318604",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "014321",
+      "name": "石坂永伍",
+      "score": "84.00",
+      "style": "両",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "014495",
+      "name": "下沖功児",
+      "score": "88.15",
+      "style": "逃",
+      "back": 4,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "013782",
+      "name": "原真司",
+      "score": "88.25",
+      "style": "追",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "013584",
+      "name": "坂田学",
+      "score": "79.20",
+      "style": "両",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "013296",
+      "name": "林明宏",
+      "score": "82.71",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "014195",
+      "name": "田中孝法",
+      "score": "78.05",
+      "style": "追",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604"
+      }
+    },
+    {
+      "number": 7,
+      "snum": "014305",
+      "name": "大谷靖茂",
+      "score": "90.57",
+      "style": "逃",
+      "back": 7,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612318604"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      7,
+      3,
+      4
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-30T16:42:46.176Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612318604"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-30T16:42:46.176Z"
+}

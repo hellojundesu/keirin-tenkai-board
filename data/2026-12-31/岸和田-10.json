@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-31",
+  "venue": "岸和田",
+  "race": 10,
+  "raceId": "202612315610",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "015380",
+      "name": "外田心斗",
+      "score": "101.89",
+      "style": "逃",
+      "back": 5,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "014831",
+      "name": "伊藤裕貴",
+      "score": "98.04",
+      "style": "両",
+      "back": 1,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "015128",
+      "name": "嶋田誠也",
+      "score": "100.58",
+      "style": "追",
+      "back": 1,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "013656",
+      "name": "渡部哲男",
+      "score": "103.40",
+      "style": "追",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "015733",
+      "name": "都築巧",
+      "score": "97.52",
+      "style": "両",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "015208",
+      "name": "金ヶ江勇気",
+      "score": "89.60",
+      "style": "両",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610"
+      }
+    },
+    {
+      "number": 7,
+      "snum": "014672",
+      "name": "吉田茂生",
+      "score": "94.38",
+      "style": "両",
+      "back": 1,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315610"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      4,
+      5
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      6,
+      3
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-30T16:42:12.205Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612315610"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-30T16:42:12.205Z"
+}

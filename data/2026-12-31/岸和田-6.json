@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-31",
+  "venue": "岸和田",
+  "race": 6,
+  "raceId": "202612315606",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "015269",
+      "name": "佐山寛明",
+      "score": "100.72",
+      "style": "逃",
+      "back": 1,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "013737",
+      "name": "筒井敦史",
+      "score": "103.39",
+      "style": "追",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "015463",
+      "name": "畝木聖",
+      "score": "96.00",
+      "style": "逃",
+      "back": 2,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "014606",
+      "name": "稲毛健太",
+      "score": "98.05",
+      "style": "逃",
+      "back": 7,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "013741",
+      "name": "高原仁志",
+      "score": "95.63",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "013199",
+      "name": "北野武史",
+      "score": "92.90",
+      "style": "追",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202612315606"
+      }
+    }
+  ],
+  "lines": [
+    [
+      4,
+      1,
+      6
+    ],
+    [
+      3,
+      2,
+      5
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-30T16:42:15.616Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202612315606"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-30T16:42:15.616Z"
+}

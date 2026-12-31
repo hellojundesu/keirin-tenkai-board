@@ -1,0 +1,121 @@
+{
+  "date": "2027-01-01",
+  "venue": "静岡",
+  "race": 2,
+  "raceId": "202701013802",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "014297",
+      "name": "田中勝仁",
+      "score": "84.14",
+      "style": "両",
+      "back": 8,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "015339",
+      "name": "土田武志",
+      "score": "87.39",
+      "style": "逃",
+      "back": 11,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "014169",
+      "name": "富安保充",
+      "score": "80.54",
+      "style": "追",
+      "back": 2,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "014464",
+      "name": "中西司",
+      "score": "84.04",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "014992",
+      "name": "楠野史尭",
+      "score": "85.63",
+      "style": "両",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "014513",
+      "name": "樋口絢土",
+      "score": "79.94",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013802"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      4
+    ],
+    [
+      3
+    ],
+    [
+      2,
+      5,
+      6
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-31T16:53:32.407Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202701013802"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-31T16:53:32.407Z"
+}

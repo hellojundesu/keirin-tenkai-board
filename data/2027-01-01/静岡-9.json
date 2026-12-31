@@ -1,0 +1,123 @@
+{
+  "date": "2027-01-01",
+  "venue": "静岡",
+  "race": 9,
+  "raceId": "202701013809",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "014017",
+      "name": "大塚玲",
+      "score": "96.08",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "014394",
+      "name": "不破将登",
+      "score": "98.25",
+      "style": "両",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "014221",
+      "name": "古川尚耶",
+      "score": "95.73",
+      "style": "追",
+      "back": 0,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "015441",
+      "name": "鈴木陸来",
+      "score": "102.16",
+      "style": "逃",
+      "back": 4,
+      "start": 13,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "013533",
+      "name": "佐藤愼太郎",
+      "score": "100.46",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "014145",
+      "name": "篠原忍",
+      "score": "90.67",
+      "style": "両",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013809"
+      }
+    }
+  ],
+  "lines": [
+    [
+      4,
+      1,
+      5
+    ],
+    [
+      3
+    ],
+    [
+      2
+    ],
+    [
+      6
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-31T16:53:25.115Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202701013809"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-31T16:53:25.115Z"
+}

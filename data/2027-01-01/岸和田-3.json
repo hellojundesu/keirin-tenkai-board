@@ -1,0 +1,139 @@
+{
+  "date": "2027-01-01",
+  "venue": "岸和田",
+  "race": 3,
+  "raceId": "202701015603",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "015665",
+      "name": "福田要",
+      "score": "85.45",
+      "style": "両",
+      "back": 1,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "015903",
+      "name": "谷澤優貴",
+      "score": "86.79",
+      "style": "逃",
+      "back": 3,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "014109",
+      "name": "吉松直人",
+      "score": "94.37",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "013477",
+      "name": "宮司周郎",
+      "score": "86.06",
+      "style": "追",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "014403",
+      "name": "櫻井太士",
+      "score": "83.53",
+      "style": "追",
+      "back": 2,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "013735",
+      "name": "井上剛",
+      "score": "71.11",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603"
+      }
+    },
+    {
+      "number": 7,
+      "snum": "015288",
+      "name": "薦田将伍",
+      "score": "93.61",
+      "style": "逃",
+      "back": 4,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701015603"
+      }
+    }
+  ],
+  "lines": [
+    [
+      7,
+      3,
+      5
+    ],
+    [
+      1
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      6
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-31T16:53:44.839Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202701015603"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-31T16:53:44.839Z"
+}

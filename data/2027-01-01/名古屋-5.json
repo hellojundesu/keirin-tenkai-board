@@ -1,0 +1,145 @@
+{
+  "date": "2027-01-01",
+  "venue": "名古屋",
+  "race": 5,
+  "raceId": "202701014205",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "016045",
+      "name": "前田真希",
+      "score": "48.93",
+      "style": "両",
+      "back": 1,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "015309",
+      "name": "黒沢夢姫",
+      "score": "49.83",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "015858",
+      "name": "平子結菜",
+      "score": "52.43",
+      "style": "両",
+      "back": 1,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "015401",
+      "name": "清水彩那",
+      "score": "51.83",
+      "style": "両",
+      "back": 2,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "015402",
+      "name": "鈴木樹里",
+      "score": "49.42",
+      "style": "両",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "015677",
+      "name": "浜地晴帆",
+      "score": "47.42",
+      "style": "両",
+      "back": 2,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205"
+      }
+    },
+    {
+      "number": 7,
+      "snum": "014909",
+      "name": "浦部郁里",
+      "score": "49.97",
+      "style": "追",
+      "back": 0,
+      "start": 10,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701014205"
+      }
+    }
+  ],
+  "lines": [
+    [
+      7
+    ],
+    [
+      1
+    ],
+    [
+      3
+    ],
+    [
+      2
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ],
+    [
+      4
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-31T16:53:16.253Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202701014205"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-31T16:53:16.253Z"
+}

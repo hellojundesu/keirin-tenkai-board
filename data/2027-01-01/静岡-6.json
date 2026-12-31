@@ -1,0 +1,127 @@
+{
+  "date": "2027-01-01",
+  "venue": "静岡",
+  "race": 6,
+  "raceId": "202701013806",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "015133",
+      "name": "佐藤友香",
+      "score": "46.89",
+      "style": "追",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "015852",
+      "name": "普久原美海",
+      "score": "50.03",
+      "style": "追",
+      "back": 1,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "015069",
+      "name": "細田愛未",
+      "score": "54.33",
+      "style": "両",
+      "back": 3,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "015777",
+      "name": "谷元音羽",
+      "score": "51.39",
+      "style": "両",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "016028",
+      "name": "小原乃亜",
+      "score": "55.00",
+      "style": "両",
+      "back": 10,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "016035",
+      "name": "伊藤梨里花",
+      "score": "54.00",
+      "style": "両",
+      "back": 8,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013806"
+      }
+    }
+  ],
+  "lines": [
+    [
+      5
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      6
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-31T16:53:28.038Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202701013806"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-31T16:53:28.038Z"
+}

@@ -1,0 +1,135 @@
+{
+  "date": "2027-01-01",
+  "venue": "別府",
+  "race": 7,
+  "raceId": "202701018607",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "013520",
+      "name": "高木竜司",
+      "score": "93.67",
+      "style": "追",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "015658",
+      "name": "長松大祐",
+      "score": "86.31",
+      "style": "逃",
+      "back": 3,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "015995",
+      "name": "伊藤京介",
+      "score": "95.07",
+      "style": "逃",
+      "back": 10,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "014176",
+      "name": "笹倉慎也",
+      "score": "95.13",
+      "style": "追",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "015556",
+      "name": "上野恭哉",
+      "score": "88.29",
+      "style": "両",
+      "back": 6,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "014321",
+      "name": "石坂永伍",
+      "score": "84.00",
+      "style": "両",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607"
+      }
+    },
+    {
+      "number": 7,
+      "snum": "015752",
+      "name": "石川航大",
+      "score": "89.24",
+      "style": "逃",
+      "back": 7,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701018607"
+      }
+    }
+  ],
+  "lines": [
+    [
+      7,
+      2,
+      5,
+      1
+    ],
+    [
+      3,
+      4,
+      6
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-31T16:54:36.889Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202701018607"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-31T16:54:36.889Z"
+}

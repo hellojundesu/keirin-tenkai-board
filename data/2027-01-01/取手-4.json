@@ -1,0 +1,135 @@
+{
+  "date": "2027-01-01",
+  "venue": "取手",
+  "race": 4,
+  "raceId": "202701012304",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "013601",
+      "name": "工藤政志",
+      "score": "82.48",
+      "style": "追",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "015350",
+      "name": "山本修平",
+      "score": "88.13",
+      "style": "逃",
+      "back": 8,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "011800",
+      "name": "三住博昭",
+      "score": "85.92",
+      "style": "追",
+      "back": 0,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "014225",
+      "name": "伊藤亮",
+      "score": "91.81",
+      "style": "追",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "015959",
+      "name": "中野楚樂",
+      "score": "82.24",
+      "style": "逃",
+      "back": 12,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "013456",
+      "name": "小林和彦",
+      "score": "73.14",
+      "style": "両",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304"
+      }
+    },
+    {
+      "number": 7,
+      "snum": "013860",
+      "name": "藤原清隆",
+      "score": "79.00",
+      "style": "追",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701012304"
+      }
+    }
+  ],
+  "lines": [
+    [
+      2,
+      4,
+      6
+    ],
+    [
+      5,
+      1,
+      3,
+      7
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-31T16:53:57.658Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202701012304"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-31T16:53:57.658Z"
+}

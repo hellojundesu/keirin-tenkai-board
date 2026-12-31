@@ -1,0 +1,119 @@
+{
+  "date": "2027-01-01",
+  "venue": "静岡",
+  "race": 8,
+  "raceId": "202701013808",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "015036",
+      "name": "尾形鉄馬",
+      "score": "99.25",
+      "style": "追",
+      "back": 1,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "015046",
+      "name": "山本紳貴",
+      "score": "98.15",
+      "style": "追",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "015685",
+      "name": "小笠原一真",
+      "score": "90.62",
+      "style": "逃",
+      "back": 11,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "014212",
+      "name": "山崎将幸",
+      "score": "102.05",
+      "style": "追",
+      "back": 0,
+      "start": 11,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "015608",
+      "name": "山口多聞",
+      "score": "97.84",
+      "style": "逃",
+      "back": 8,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "014867",
+      "name": "巴直也",
+      "score": "82.44",
+      "style": "追",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701013808"
+      }
+    }
+  ],
+  "lines": [
+    [
+      3,
+      4,
+      1
+    ],
+    [
+      5,
+      2,
+      6
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2026-12-31T16:53:25.998Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202701013808"
+  ],
+  "missingFields": [],
+  "updatedAt": "2026-12-31T16:53:25.998Z"
+}

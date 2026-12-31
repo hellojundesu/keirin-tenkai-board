@@ -28,6 +28,24 @@ RACE_LIST_API = f"{HOST}/race/api_race_list.html"
 RESULT_URL = f"{HOST}/db/result/?race_id={{race_id}}"
 STOP_HTTP = {401, 403, 429}
 
+# The schedule API may retain an abandoned meeting tab, but return a valid,
+# empty race list for unrun days. Blank HTML alone is never cancellation evidence.
+# Each exception is scoped to the verified date, venue and meeting group.
+CONFIRMED_WITHDRAWALS = {
+    ("2026-12-26", "61"): {
+        "meeting_group_id": "2026122361",
+        "source": "https://www.zenrin.or.jp/news/detail/20261224215349.html",
+    },
+    ("2026-12-26", "75"): {
+        "meeting_group_id": "2026122375",
+        "source": "https://www.zenrin.or.jp/news/detail/20261225192859.html",
+    },
+    ("2026-12-27", "56"): {
+        "meeting_group_id": "2026122356",
+        "source": "https://www.zenrin.or.jp/news/detail/20261225192859.html",
+    },
+}
+
 
 class AcquisitionStop(RuntimeError):
     """Access restriction or hard budget: no further HTTP calls are permitted."""
@@ -165,7 +183,30 @@ class LiveHttpProvider:
         raise RuntimeError("fetch failed")
 
 
-def fetch_expected(provider, day: str, *, unresolved_venues: dict[str, str] | None = None) -> list[dict[str, Any]]:
+def confirmed_withdrawal(page: str, day: str, code: str, known_race_ids: set[str]) -> dict[str, str] | None:
+    evidence = CONFIRMED_WITHDRAWALS.get((day, code))
+    if not evidence:
+        return None
+    prefix = day.replace("-", "") + code
+    if any(race_id.startswith(prefix) for race_id in known_race_ids):
+        # Previously observed IDs require individual results/refund evidence.
+        return None
+    # Match the live API's actual empty-list structure and exact meeting identity.
+    # A malformed response, wrong venue/date, or any racing IDs must fail closed.
+    if (not re.search(r'id\s*=\s*"racelist_' + re.escape(code) + r'"', page)
+            or not re.search(r'kaisai_group_id=' + re.escape(evidence["meeting_group_id"]) + r'(?:["&])', page)
+            or not re.search(r"kaisai_date:\s*'" + re.escape(day.replace("-", "")) + r"'", page)
+            or not re.search(r"var jyo_cd\s*=\s*'" + re.escape(code) + r"'", page)
+            or not re.search(r'<ul\s+class="RaceList"\s*>\s*</ul>', page)
+            or re.search(r'racing_color_\d+', page)
+            or re.search(r'<ul\s+class="RaceList"\s*>(?!\s*</ul>)', page)):
+        return None
+    return dict(evidence)
+
+
+def fetch_expected(provider, day: str, *, unresolved_venues: dict[str, str] | None = None,
+                   withdrawn_venues: dict[str, dict[str, str]] | None = None,
+                   known_race_ids: set[str] | None = None) -> list[dict[str, Any]]:
     compact = day.replace("-", "")
     index = provider.get(f"schedule-index-{compact}", schedule_url(day))
     codes = []
@@ -183,6 +224,11 @@ def fetch_expected(provider, day: str, *, unresolved_venues: dict[str, str] | No
     for code in codes:
         try:
             page = provider.get(f"schedule-{compact}-{code}", schedule_url(day, code))
+            if withdrawn_venues is not None:
+                evidence = confirmed_withdrawal(page, day, code, known_race_ids or set())
+                if evidence:
+                    withdrawn_venues[code] = evidence
+                    continue
             expected.extend(parse_expected_races(index, {code: page}, day, only_venues={code}))
         except AcquisitionStop:
             raise
@@ -226,8 +272,13 @@ def should_fetch(previous: dict[str, Any] | None, race_date: dt.date, today: dt.
 
 def acquire_day(provider, day: str, state: dict[str, Any], *, now_jst: dt.datetime, correction_days: int = 2, force: bool = False, retry_only: bool = False) -> tuple[dict, list[dict]]:
     unresolved_venues: dict[str, str] = {}
+    withdrawn_venues: dict[str, dict[str, str]] = {}
+    prior_day = state.get("days", {}).get(day, {})
+    known_race_ids = set(prior_day.get("races", {}))
+    known_race_ids.update((prior_day.get("manifest") or {}).get("expected_race_ids", []))
     try:
-        expected = fetch_expected(provider, day, unresolved_venues=unresolved_venues)
+        expected = fetch_expected(provider, day, unresolved_venues=unresolved_venues,
+                                  withdrawn_venues=withdrawn_venues, known_race_ids=known_race_ids)
     except NoRaceDay:
         expected_hash = hashlib.sha256(b"").hexdigest()
         generation_id = hashlib.sha256(f"result\0{day}\0{expected_hash}".encode()).hexdigest()
@@ -286,6 +337,8 @@ def acquire_day(provider, day: str, state: dict[str, Any], *, now_jst: dt.dateti
             "missing_bet_types": normalized["payout"]["missing_bet_types"], "updated_at": utc_now(),
         }
     due_incomplete = counts["not_published"] + counts["fetch_failed"] + counts["parse_failed"] + counts["partial_payout"]
+    if withdrawn_venues:
+        counts["schedule_confirmed_withdrawn_venues"] = len(withdrawn_venues)
     if unresolved_venues:
         counts["schedule_unresolved_venues"] = len(unresolved_venues)
     status = "partial" if due_incomplete or unresolved_venues else ("waiting" if counts["not_due"] else "complete")
@@ -295,6 +348,8 @@ def acquire_day(provider, day: str, state: dict[str, Any], *, now_jst: dt.dateti
         "expected_race_hash": expected_hash, "counts": counts, "generated_at": utc_now(),
         "publishable_records": len(records),
     }
+    if withdrawn_venues:
+        manifest["confirmed_withdrawn_venues"] = withdrawn_venues
     if unresolved_venues:
         manifest.update({"day_state": "schedule_partial",
                          "unresolved_venues": unresolved_venues,
@@ -360,7 +415,13 @@ def main() -> int:
         atomic_json(target / "result_manifest.json", manifest)
         atomic_json(target / "result_records.json", records)
         atomic_json(args.state, state)
-        summary["dates"].append({"date": day, "status": manifest["generation_status"], "counts": manifest["counts"]})
+        summary["dates"].append({"date": day, "status": manifest["generation_status"], "counts": manifest["counts"],
+                                 "confirmed_withdrawn_venues": manifest.get("confirmed_withdrawn_venues", {}),
+                                 "unresolved_venues": manifest.get("unresolved_venues", {})})
+        for code, evidence in manifest.get("confirmed_withdrawn_venues", {}).items():
+            print(f"確認済み開催打ち切り {day} {code}: {evidence['source']}", flush=True)
+        for code, reason in manifest.get("unresolved_venues", {}).items():
+            print(f"::warning title=開催未確認 {day} {code}::{reason}", flush=True)
         if stop_access: break
     summary.update({"request_count": provider.request_count, "finished_at": utc_now()})
     # Keep per-race diagnostics in the report without storing page bodies or credentials.

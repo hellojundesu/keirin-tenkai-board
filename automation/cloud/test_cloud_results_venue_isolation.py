@@ -1,7 +1,7 @@
 import datetime as dt
 import unittest
 from unittest.mock import patch
-from cloud_results_live import AcquisitionStop, FixtureProvider, acquire_day
+from cloud_results_live import AcquisitionStop, FixtureProvider, acquire_day, confirmed_withdrawal, plan_dates
 
 DAY = '2026-12-26'
 NOW = dt.datetime.fromisoformat('2026-12-28T00:00:00+09:00')
@@ -43,3 +43,47 @@ class ScheduleIsolationTest(unittest.TestCase):
                 return super().get(key, url)
         with self.assertRaises(AcquisitionStop):
             acquire_day(Stop(PAGES), DAY, {}, now_jst=NOW)
+
+    def set_up_withdrawal(self):
+        return (
+            '<div id="racelist_61"><a href="?kaisai_group_id=2026122361">'
+            '競輪データならＢｅｔｉｍｏ杯</a><ul class="RaceList">\n</ul></div>'
+            "<script>var data = {kaisai_date: '20261226'}; var jyo_cd = '61';</script>"
+        )
+
+    def test_confirmed_withdrawal_completes_only_active_venue(self):
+        pages = dict(PAGES, **{'schedule-20261226-61': self.set_up_withdrawal()})
+        state = {}
+        with patch('cloud_results_live.parse_payouts', return_value=([{'payout_status':'refunded'}]*5, [])):
+            manifest, records = acquire_day(FixtureProvider(pages), DAY, state, now_jst=NOW)
+        self.assertEqual(manifest['generation_status'], 'complete')
+        self.assertEqual(set(manifest['confirmed_withdrawn_venues']), {'61'})
+        self.assertEqual(manifest['counts']['schedule_confirmed_withdrawn_venues'], 1)
+        self.assertEqual(manifest['expected_race_ids'], ['202612263601'])
+        self.assertEqual([x['record_id'] for x in records], ['202612263601'])
+        self.assertNotIn('202612266101', state['days'][DAY]['races'])
+        dates, _ = plan_dates(state, '2026-12-27', start_date=DAY, max_days=3)
+        self.assertEqual(dates, ['2026-12-27'])
+
+    def test_blank_wrong_identity_or_real_rows_never_excused(self):
+        page = self.set_up_withdrawal()
+        for modified in [
+            '',
+            page.replace('2026122361', '2026122461'),
+            page.replace("kaisai_date: '20261226'", "kaisai_date: '20261227'"),
+            page.replace("var jyo_cd = '61'", "var jyo_cd = '75'"),
+            page.replace('<ul class="RaceList">', '<ul class="RaceList"><li>unexpected</li>'),
+            page + '<li id="racing_color_202612266101">',
+        ]:
+            self.assertIsNone(confirmed_withdrawal(modified, DAY, '61', set()))
+        self.assertIsNone(confirmed_withdrawal(page, '2026-12-27', '61', set()))
+        self.assertIsNone(confirmed_withdrawal(page, DAY, '61', {'202612266101'}))
+
+    def test_previously_expected_race_still_unresolved(self):
+        pages = dict(PAGES, **{'schedule-20261226-61': self.set_up_withdrawal()})
+        state = {'days': {DAY: {'races': {}, 'manifest': {'expected_race_ids': ['202612266101']}}}}
+        with patch('cloud_results_live.parse_payouts', return_value=([{'payout_status':'refunded'}]*5, [])):
+            manifest, records = acquire_day(FixtureProvider(pages), DAY, state, now_jst=NOW)
+        self.assertEqual(manifest['generation_status'], 'partial')
+        self.assertIn('61', manifest['unresolved_venues'])
+        self.assertNotIn('confirmed_withdrawn_venues', manifest)

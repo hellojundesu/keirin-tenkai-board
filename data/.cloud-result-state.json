@@ -29243,7 +29243,7 @@
         "schema_version": 1,
         "race_date": "2026-12-26",
         "generation_id": "722a5ebf7b465f1b391d95d60816a59e6429730f3fa83de515e1dd0084ae075f",
-        "generation_status": "partial",
+        "generation_status": "complete",
         "expected_race_ids": [
           "202612262301",
           "202612262302",
@@ -29321,18 +29321,22 @@
           "partial_payout": 0,
           "skipped_complete": 64,
           "cancelled": 12,
-          "schedule_unresolved_venues": 2
+          "schedule_confirmed_withdrawn_venues": 2
         },
-        "generated_at": "2026-12-31T00:38:15.332807Z",
+        "generated_at": "2026-12-31T00:50:02.454635Z",
         "publishable_records": 0,
-        "day_state": "schedule_partial",
-        "unresolved_venues": {
-          "61": "開催場の期待レースが0件です: 61",
-          "75": "開催場の期待レースが0件です: 75"
-        },
-        "expected_race_ids_complete": false
+        "confirmed_withdrawn_venues": {
+          "61": {
+            "meeting_group_id": "2026122361",
+            "source": "https://www.zenrin.or.jp/news/detail/20261224215349.html"
+          },
+          "75": {
+            "meeting_group_id": "2026122375",
+            "source": "https://www.zenrin.or.jp/news/detail/20261225192859.html"
+          }
+        }
       },
-      "updated_at": "2026-12-31T00:38:15.332825Z"
+      "updated_at": "2026-12-31T00:50:02.454653Z"
     },
     "2026-12-27": {
       "races": {
@@ -29827,7 +29831,7 @@
         "schema_version": 1,
         "race_date": "2026-12-27",
         "generation_id": "7bef4211a840aaa3407cf9df11156683d917db0765875487abf8de18e7f3ec41",
-        "generation_status": "partial",
+        "generation_status": "complete",
         "expected_race_ids": [
           "202612272201",
           "202612272202",
@@ -29922,17 +29926,18 @@
           "partial_payout": 0,
           "skipped_complete": 81,
           "cancelled": 0,
-          "schedule_unresolved_venues": 1
+          "schedule_confirmed_withdrawn_venues": 1
         },
-        "generated_at": "2026-12-31T00:38:05.329041Z",
+        "generated_at": "2026-12-31T00:49:52.492244Z",
         "publishable_records": 0,
-        "day_state": "schedule_partial",
-        "unresolved_venues": {
-          "56": "開催場の期待レースが0件です: 56"
-        },
-        "expected_race_ids_complete": false
+        "confirmed_withdrawn_venues": {
+          "56": {
+            "meeting_group_id": "2026122356",
+            "source": "https://www.zenrin.or.jp/news/detail/20261225192859.html"
+          }
+        }
       },
-      "updated_at": "2026-12-31T00:38:05.329059Z"
+      "updated_at": "2026-12-31T00:49:52.492263Z"
     },
     "2026-12-28": {
       "races": {
@@ -31750,13 +31755,13 @@
           "fetch_failed": 0,
           "parse_failed": 0,
           "partial_payout": 0,
-          "skipped_complete": 0,
+          "skipped_complete": 71,
           "cancelled": 0
         },
-        "generated_at": "2026-12-31T00:37:54.448476Z",
-        "publishable_records": 213
+        "generated_at": "2026-12-31T00:49:41.526400Z",
+        "publishable_records": 0
       },
-      "updated_at": "2026-12-31T00:37:54.448479Z"
+      "updated_at": "2026-12-31T00:49:41.526418Z"
     }
   }
 }

@@ -1,0 +1,135 @@
+{
+  "date": "2027-01-02",
+  "venue": "奈良",
+  "race": 1,
+  "raceId": "202701025301",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "012681",
+      "name": "辻力",
+      "score": "80.81",
+      "style": "追",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "015743",
+      "name": "丸林駿太",
+      "score": "78.75",
+      "style": "逃",
+      "back": 11,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "012242",
+      "name": "穴井利久",
+      "score": "77.82",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "015990",
+      "name": "児玉東次郎",
+      "score": "75.71",
+      "style": "逃",
+      "back": 12,
+      "start": 16,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "014550",
+      "name": "龍門慎太郎",
+      "score": "72.31",
+      "style": "追",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "013375",
+      "name": "五反田豊和",
+      "score": "69.17",
+      "style": "両",
+      "back": 5,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301"
+      }
+    },
+    {
+      "number": 7,
+      "snum": "013647",
+      "name": "光畑政志",
+      "score": "68.67",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701025301"
+      }
+    }
+  ],
+  "lines": [
+    [
+      4,
+      1,
+      5,
+      7
+    ],
+    [
+      2,
+      3,
+      6
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2027-01-01T17:01:09.180Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202701025301"
+  ],
+  "missingFields": [],
+  "updatedAt": "2027-01-01T17:01:09.180Z"
+}

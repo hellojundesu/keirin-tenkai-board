@@ -1,0 +1,123 @@
+{
+  "date": "2027-01-02",
+  "venue": "静岡",
+  "race": 1,
+  "raceId": "202701023801",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "015806",
+      "name": "山本天平",
+      "score": "85.71",
+      "style": "逃",
+      "back": 10,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "014277",
+      "name": "山口慎吾",
+      "score": "83.95",
+      "style": "追",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "014513",
+      "name": "樋口絢土",
+      "score": "79.94",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "012679",
+      "name": "坂上忠克",
+      "score": "86.63",
+      "style": "追",
+      "back": 0,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "014297",
+      "name": "田中勝仁",
+      "score": "84.14",
+      "style": "両",
+      "back": 8,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "014438",
+      "name": "緑川修平",
+      "score": "76.00",
+      "style": "逃",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701023801"
+      }
+    }
+  ],
+  "lines": [
+    [
+      4
+    ],
+    [
+      1,
+      5,
+      2
+    ],
+    [
+      3
+    ],
+    [
+      6
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2027-01-01T16:59:55.576Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202701023801"
+  ],
+  "missingFields": [],
+  "updatedAt": "2027-01-01T16:59:55.576Z"
+}

@@ -1,0 +1,119 @@
+{
+  "date": "2027-01-02",
+  "venue": "岸和田",
+  "race": 7,
+  "raceId": "202701025607",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "015208",
+      "name": "金ヶ江勇気",
+      "score": "89.60",
+      "style": "両",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "012972",
+      "name": "金子貴志",
+      "score": "87.62",
+      "style": "追",
+      "back": 1,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "015193",
+      "name": "藏本徹二",
+      "score": "90.72",
+      "style": "両",
+      "back": 0,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "012669",
+      "name": "伊藤正樹",
+      "score": "100.89",
+      "style": "追",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "015821",
+      "name": "志田愛希飛",
+      "score": "94.04",
+      "style": "逃",
+      "back": 17,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "013357",
+      "name": "近藤誠二",
+      "score": "96.55",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701025607"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      6,
+      3
+    ],
+    [
+      5,
+      4,
+      2
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2027-01-01T17:00:02.663Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202701025607"
+  ],
+  "missingFields": [],
+  "updatedAt": "2027-01-01T17:00:02.663Z"
+}

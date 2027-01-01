@@ -1,0 +1,121 @@
+{
+  "date": "2027-01-02",
+  "venue": "取手",
+  "race": 2,
+  "raceId": "202701022302",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "011817",
+      "name": "有賀高士",
+      "score": "82.71",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "014225",
+      "name": "伊藤亮",
+      "score": "91.81",
+      "style": "追",
+      "back": 0,
+      "start": 4,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "015898",
+      "name": "岩原健馬",
+      "score": "81.13",
+      "style": "逃",
+      "back": 12,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "015350",
+      "name": "山本修平",
+      "score": "88.13",
+      "style": "逃",
+      "back": 8,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "013551",
+      "name": "女屋文伸",
+      "score": "72.62",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "012930",
+      "name": "浦崎貴史",
+      "score": "67.04",
+      "style": "追",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701022302"
+      }
+    }
+  ],
+  "lines": [
+    [
+      4,
+      2,
+      5
+    ],
+    [
+      6
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2027-01-01T17:00:21.054Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202701022302"
+  ],
+  "missingFields": [],
+  "updatedAt": "2027-01-01T17:00:21.054Z"
+}

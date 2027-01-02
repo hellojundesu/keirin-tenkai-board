@@ -1,0 +1,924 @@
+{
+  "date": "2027-01-03",
+  "updatedAt": "2027-01-02T15:57:37.514Z",
+  "status": "complete",
+  "scope": "all",
+  "races": [
+    {
+      "venue": "岐阜",
+      "race": 1,
+      "updatedAt": "2027-01-02T15:56:48.707Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "岐阜",
+      "race": 2,
+      "updatedAt": "2027-01-02T15:56:47.403Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "岐阜",
+      "race": 3,
+      "updatedAt": "2027-01-02T15:56:45.519Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "岐阜",
+      "race": 4,
+      "updatedAt": "2027-01-02T15:56:45.156Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "岐阜",
+      "race": 5,
+      "updatedAt": "2027-01-02T15:56:43.299Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "岐阜",
+      "race": 6,
+      "updatedAt": "2027-01-02T15:56:42.416Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "岐阜",
+      "race": 7,
+      "updatedAt": "2027-01-02T15:56:41.395Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "岐阜",
+      "race": 8,
+      "updatedAt": "2027-01-02T15:56:40.949Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "岐阜",
+      "race": 9,
+      "updatedAt": "2027-01-02T15:56:39.288Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "岐阜",
+      "race": 10,
+      "updatedAt": "2027-01-02T15:56:38.134Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "岐阜",
+      "race": 11,
+      "updatedAt": "2027-01-02T15:56:37.026Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "岐阜",
+      "race": 12,
+      "updatedAt": "2027-01-02T15:56:36.688Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "熊本",
+      "race": 1,
+      "updatedAt": "2027-01-02T15:57:03.244Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "熊本",
+      "race": 2,
+      "updatedAt": "2027-01-02T15:57:01.497Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "熊本",
+      "race": 3,
+      "updatedAt": "2027-01-02T15:57:00.942Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "熊本",
+      "race": 4,
+      "updatedAt": "2027-01-02T15:56:59.148Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "熊本",
+      "race": 5,
+      "updatedAt": "2027-01-02T15:56:58.116Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "熊本",
+      "race": 6,
+      "updatedAt": "2027-01-02T15:56:57.025Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "熊本",
+      "race": 7,
+      "updatedAt": "2027-01-02T15:56:56.590Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "熊本",
+      "race": 8,
+      "updatedAt": "2027-01-02T15:56:55.368Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "熊本",
+      "race": 9,
+      "updatedAt": "2027-01-02T15:56:53.341Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "熊本",
+      "race": 10,
+      "updatedAt": "2027-01-02T15:56:52.333Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "熊本",
+      "race": 11,
+      "updatedAt": "2027-01-02T15:56:51.428Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "熊本",
+      "race": 12,
+      "updatedAt": "2027-01-02T15:56:50.966Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "広島",
+      "race": 1,
+      "updatedAt": "2027-01-02T15:56:34.369Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "広島",
+      "race": 2,
+      "updatedAt": "2027-01-02T15:56:32.502Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "広島",
+      "race": 3,
+      "updatedAt": "2027-01-02T15:56:31.468Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "広島",
+      "race": 4,
+      "updatedAt": "2027-01-02T15:56:30.499Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "広島",
+      "race": 5,
+      "updatedAt": "2027-01-02T15:56:29.458Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "広島",
+      "race": 6,
+      "updatedAt": "2027-01-02T15:56:28.500Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "広島",
+      "race": 7,
+      "updatedAt": "2027-01-02T15:56:27.498Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "広島",
+      "race": 8,
+      "updatedAt": "2027-01-02T15:56:27.111Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "広島",
+      "race": 9,
+      "updatedAt": "2027-01-02T15:56:06.132Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "広島",
+      "race": 10,
+      "updatedAt": "2027-01-02T15:56:05.623Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "広島",
+      "race": 11,
+      "updatedAt": "2027-01-02T15:56:04.312Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "広島",
+      "race": 12,
+      "updatedAt": "2027-01-02T15:56:02.613Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "取手",
+      "race": 1,
+      "updatedAt": "2027-01-02T15:56:01.069Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "取手",
+      "race": 2,
+      "updatedAt": "2027-01-02T15:55:59.175Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "取手",
+      "race": 3,
+      "updatedAt": "2027-01-02T15:55:58.188Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "取手",
+      "race": 4,
+      "updatedAt": "2027-01-02T15:55:57.823Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "取手",
+      "race": 5,
+      "updatedAt": "2027-01-02T15:55:55.915Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "取手",
+      "race": 6,
+      "updatedAt": "2027-01-02T15:55:54.923Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "取手",
+      "race": 7,
+      "updatedAt": "2027-01-02T15:55:54.544Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "取手",
+      "race": 8,
+      "updatedAt": "2027-01-02T15:55:52.816Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "取手",
+      "race": 9,
+      "updatedAt": "2027-01-02T15:55:51.622Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "取手",
+      "race": 10,
+      "updatedAt": "2027-01-02T15:55:50.653Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "取手",
+      "race": 11,
+      "updatedAt": "2027-01-02T15:55:50.271Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "取手",
+      "race": 12,
+      "updatedAt": "2027-01-02T15:55:48.423Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "小倉",
+      "race": 1,
+      "updatedAt": "2027-01-02T15:57:37.402Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "小倉",
+      "race": 2,
+      "updatedAt": "2027-01-02T15:57:36.888Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "小倉",
+      "race": 3,
+      "updatedAt": "2027-01-02T15:57:35.618Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "小倉",
+      "race": 4,
+      "updatedAt": "2027-01-02T15:57:33.717Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "小倉",
+      "race": 5,
+      "updatedAt": "2027-01-02T15:57:33.346Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "小倉",
+      "race": 6,
+      "updatedAt": "2027-01-02T15:57:31.537Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "小倉",
+      "race": 7,
+      "updatedAt": "2027-01-02T15:57:30.485Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "松山",
+      "race": 1,
+      "updatedAt": "2027-01-02T15:57:10.877Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "松山",
+      "race": 2,
+      "updatedAt": "2027-01-02T15:57:09.885Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "松山",
+      "race": 3,
+      "updatedAt": "2027-01-02T15:57:08.951Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "松山",
+      "race": 4,
+      "updatedAt": "2027-01-02T15:57:07.870Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "松山",
+      "race": 5,
+      "updatedAt": "2027-01-02T15:57:06.907Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "松山",
+      "race": 6,
+      "updatedAt": "2027-01-02T15:57:06.514Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "松山",
+      "race": 7,
+      "updatedAt": "2027-01-02T15:57:04.630Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "大垣",
+      "race": 1,
+      "updatedAt": "2027-01-02T15:57:19.491Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "大垣",
+      "race": 2,
+      "updatedAt": "2027-01-02T15:57:18.588Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "大垣",
+      "race": 3,
+      "updatedAt": "2027-01-02T15:57:18.076Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "大垣",
+      "race": 4,
+      "updatedAt": "2027-01-02T15:57:16.240Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "大垣",
+      "race": 5,
+      "updatedAt": "2027-01-02T15:57:15.836Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "大垣",
+      "race": 6,
+      "updatedAt": "2027-01-02T15:57:14.027Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "大垣",
+      "race": 7,
+      "updatedAt": "2027-01-02T15:57:12.938Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "奈良",
+      "race": 1,
+      "updatedAt": "2027-01-02T15:57:29.105Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "奈良",
+      "race": 2,
+      "updatedAt": "2027-01-02T15:57:27.793Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "奈良",
+      "race": 3,
+      "updatedAt": "2027-01-02T15:57:26.570Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "奈良",
+      "race": 4,
+      "updatedAt": "2027-01-02T15:57:24.637Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "奈良",
+      "race": 5,
+      "updatedAt": "2027-01-02T15:57:23.899Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "奈良",
+      "race": 6,
+      "updatedAt": "2027-01-02T15:57:23.301Z",
+      "missingFields": 0
+    },
+    {
+      "venue": "奈良",
+      "race": 7,
+      "updatedAt": "2027-01-02T15:57:21.453Z",
+      "missingFields": 0
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "sourceWarnings": [
+    {
+      "label": "開催一覧",
+      "source": "KEIRIN.JP",
+      "code": "PRIMARY_UNAVAILABLE",
+      "message": "Waiting failed: 30000ms exceeded"
+    },
+    {
+      "label": "取手",
+      "source": "KEIRIN.JP",
+      "code": "PRIMARY_UNAVAILABLE",
+      "message": "対象日の公式開催一覧を確認できないため基本出走表を第二取得元へ切替"
+    },
+    {
+      "label": "広島",
+      "source": "KEIRIN.JP",
+      "code": "PRIMARY_UNAVAILABLE",
+      "message": "対象日の公式開催一覧を確認できないため基本出走表を第二取得元へ切替"
+    },
+    {
+      "label": "岐阜",
+      "source": "KEIRIN.JP",
+      "code": "PRIMARY_UNAVAILABLE",
+      "message": "対象日の公式開催一覧を確認できないため基本出走表を第二取得元へ切替"
+    },
+    {
+      "label": "熊本",
+      "source": "KEIRIN.JP",
+      "code": "PRIMARY_UNAVAILABLE",
+      "message": "対象日の公式開催一覧を確認できないため基本出走表を第二取得元へ切替"
+    },
+    {
+      "label": "松山",
+      "source": "KEIRIN.JP",
+      "code": "PRIMARY_UNAVAILABLE",
+      "message": "対象日の公式開催一覧を確認できないため基本出走表を第二取得元へ切替"
+    },
+    {
+      "label": "大垣",
+      "source": "KEIRIN.JP",
+      "code": "PRIMARY_UNAVAILABLE",
+      "message": "対象日の公式開催一覧を確認できないため基本出走表を第二取得元へ切替"
+    },
+    {
+      "label": "奈良",
+      "source": "KEIRIN.JP",
+      "code": "PRIMARY_UNAVAILABLE",
+      "message": "対象日の公式開催一覧を確認できないため基本出走表を第二取得元へ切替"
+    },
+    {
+      "label": "小倉",
+      "source": "KEIRIN.JP",
+      "code": "PRIMARY_UNAVAILABLE",
+      "message": "対象日の公式開催一覧を確認できないため基本出走表を第二取得元へ切替"
+    }
+  ],
+  "expectedRaces": [
+    {
+      "venue": "取手",
+      "race": 12,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "取手",
+      "race": 11,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "取手",
+      "race": 10,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "取手",
+      "race": 9,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "取手",
+      "race": 8,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "取手",
+      "race": 7,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "取手",
+      "race": 6,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "取手",
+      "race": 5,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "取手",
+      "race": 4,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "取手",
+      "race": 3,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "取手",
+      "race": 2,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "取手",
+      "race": 1,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "広島",
+      "race": 12,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "広島",
+      "race": 11,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "広島",
+      "race": 10,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "広島",
+      "race": 9,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "広島",
+      "race": 8,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "広島",
+      "race": 7,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "広島",
+      "race": 6,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "広島",
+      "race": 5,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "広島",
+      "race": 4,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "広島",
+      "race": 3,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "広島",
+      "race": 2,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "広島",
+      "race": 1,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "岐阜",
+      "race": 12,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "岐阜",
+      "race": 11,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "岐阜",
+      "race": 10,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "岐阜",
+      "race": 9,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "岐阜",
+      "race": 8,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "岐阜",
+      "race": 7,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "岐阜",
+      "race": 6,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "岐阜",
+      "race": 5,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "岐阜",
+      "race": 4,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "岐阜",
+      "race": 3,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "岐阜",
+      "race": 2,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "岐阜",
+      "race": 1,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "熊本",
+      "race": 12,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "熊本",
+      "race": 11,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "熊本",
+      "race": 10,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "熊本",
+      "race": 9,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "熊本",
+      "race": 8,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "熊本",
+      "race": 7,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "熊本",
+      "race": 6,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "熊本",
+      "race": 5,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "熊本",
+      "race": 4,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "熊本",
+      "race": 3,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "熊本",
+      "race": 2,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "熊本",
+      "race": 1,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "松山",
+      "race": 7,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "松山",
+      "race": 6,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "松山",
+      "race": 5,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "松山",
+      "race": 4,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "松山",
+      "race": 3,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "松山",
+      "race": 2,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "松山",
+      "race": 1,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "大垣",
+      "race": 7,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "大垣",
+      "race": 6,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "大垣",
+      "race": 5,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "大垣",
+      "race": 4,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "大垣",
+      "race": 3,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "大垣",
+      "race": 2,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "大垣",
+      "race": 1,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "奈良",
+      "race": 7,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "奈良",
+      "race": 6,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "奈良",
+      "race": 5,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "奈良",
+      "race": 4,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "奈良",
+      "race": 3,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "奈良",
+      "race": 2,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "奈良",
+      "race": 1,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "小倉",
+      "race": 7,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "小倉",
+      "race": 6,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "小倉",
+      "race": 5,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "小倉",
+      "race": 4,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "小倉",
+      "race": 3,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "小倉",
+      "race": 2,
+      "source": "netkeirin"
+    },
+    {
+      "venue": "小倉",
+      "race": 1,
+      "source": "netkeirin"
+    }
+  ],
+  "completedVenues": [
+    "取手",
+    "広島",
+    "岐阜",
+    "熊本",
+    "松山",
+    "大垣",
+    "奈良",
+    "小倉"
+  ],
+  "discoveredVenues": [
+    "取手",
+    "広島",
+    "岐阜",
+    "熊本",
+    "松山",
+    "大垣",
+    "奈良",
+    "小倉"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "date": "2027-01-03",
+  "venue": "熊本",
+  "race": 4,
+  "raceId": "202701038704",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "015057",
+      "name": "小林史也",
+      "score": "85.48",
+      "style": "逃",
+      "back": 14,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "015847",
+      "name": "寺師幸成",
+      "score": "89.62",
+      "style": "逃",
+      "back": 11,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "014449",
+      "name": "片折勇輝",
+      "score": "81.92",
+      "style": "両",
+      "back": 1,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "014820",
+      "name": "中井勇介",
+      "score": "89.11",
+      "style": "逃",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "013824",
+      "name": "上吹越直樹",
+      "score": "91.24",
+      "style": "両",
+      "back": 0,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "014567",
+      "name": "仲松勝太",
+      "score": "79.00",
+      "style": "追",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704"
+      }
+    },
+    {
+      "number": 7,
+      "snum": "013809",
+      "name": "杉山剛",
+      "score": "82.95",
+      "style": "両",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701038704"
+      }
+    }
+  ],
+  "lines": [
+    [
+      2,
+      5,
+      6
+    ],
+    [
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      7
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2027-01-02T15:56:59.148Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202701038704"
+  ],
+  "missingFields": [],
+  "updatedAt": "2027-01-02T15:56:59.148Z"
+}

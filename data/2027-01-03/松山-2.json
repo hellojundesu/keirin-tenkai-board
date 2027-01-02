@@ -1,0 +1,119 @@
+{
+  "date": "2027-01-03",
+  "venue": "松山",
+  "race": 2,
+  "raceId": "202701037502",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "015372",
+      "name": "野上竜太",
+      "score": "83.36",
+      "style": "逃",
+      "back": 18,
+      "start": 3,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "015357",
+      "name": "藤井稜也",
+      "score": "82.75",
+      "style": "両",
+      "back": 2,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "013489",
+      "name": "藤井孝則",
+      "score": "71.13",
+      "style": "追",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "014037",
+      "name": "橋本勝弘",
+      "score": "80.61",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "014400",
+      "name": "志水祐彦",
+      "score": "83.84",
+      "style": "追",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "011427",
+      "name": "川口秀人",
+      "score": "66.88",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701037502"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      4,
+      6
+    ],
+    [
+      2,
+      5,
+      3
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2027-01-02T15:57:09.885Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202701037502"
+  ],
+  "missingFields": [],
+  "updatedAt": "2027-01-02T15:57:09.885Z"
+}

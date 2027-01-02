@@ -1,0 +1,135 @@
+{
+  "date": "2027-01-03",
+  "venue": "熊本",
+  "race": 1,
+  "raceId": "202701038701",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "012760",
+      "name": "櫻井宏智",
+      "score": "85.50",
+      "style": "追",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "012326",
+      "name": "國武耕二",
+      "score": "86.33",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "014479",
+      "name": "金子浩貴",
+      "score": "83.75",
+      "style": "追",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "013209",
+      "name": "奥谷広巳",
+      "score": "83.10",
+      "style": "追",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "015920",
+      "name": "吉野太晟",
+      "score": "88.19",
+      "style": "逃",
+      "back": 16,
+      "start": 8,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "014046",
+      "name": "秋山貴宏",
+      "score": "76.68",
+      "style": "追",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701"
+      }
+    },
+    {
+      "number": 7,
+      "snum": "015845",
+      "name": "稲留敦貴",
+      "score": "89.17",
+      "style": "逃",
+      "back": 10,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701038701"
+      }
+    }
+  ],
+  "lines": [
+    [
+      5,
+      1,
+      3,
+      4
+    ],
+    [
+      7,
+      2,
+      6
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2027-01-02T15:57:03.244Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202701038701"
+  ],
+  "missingFields": [],
+  "updatedAt": "2027-01-02T15:57:03.244Z"
+}

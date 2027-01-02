@@ -1,0 +1,123 @@
+{
+  "date": "2027-01-03",
+  "venue": "取手",
+  "race": 6,
+  "raceId": "202701032306",
+  "riders": [
+    {
+      "number": 1,
+      "snum": "014792",
+      "name": "坂本周輝",
+      "score": "98.20",
+      "style": "両",
+      "back": 2,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306"
+      }
+    },
+    {
+      "number": 2,
+      "snum": "014248",
+      "name": "吉川起也",
+      "score": "98.65",
+      "style": "両",
+      "back": 0,
+      "start": 0,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306"
+      }
+    },
+    {
+      "number": 3,
+      "snum": "012421",
+      "name": "小沼良",
+      "score": "89.32",
+      "style": "追",
+      "back": 0,
+      "start": 5,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306"
+      }
+    },
+    {
+      "number": 4,
+      "snum": "013990",
+      "name": "荻原尚人",
+      "score": "99.10",
+      "style": "追",
+      "back": 0,
+      "start": 6,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306"
+      }
+    },
+    {
+      "number": 5,
+      "snum": "012786",
+      "name": "佐藤康紀",
+      "score": "95.52",
+      "style": "追",
+      "back": 0,
+      "start": 1,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306"
+      }
+    },
+    {
+      "number": 6,
+      "snum": "013550",
+      "name": "安部達也",
+      "score": "88.46",
+      "style": "追",
+      "back": 0,
+      "start": 2,
+      "sources": {
+        "style": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "score": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "back": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306",
+        "start": "https://keirin.netkeiba.com/race/entry/?race_id=202701032306"
+      }
+    }
+  ],
+  "lines": [
+    [
+      1,
+      4,
+      5
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      6
+    ]
+  ],
+  "source": "netkeirin",
+  "lineSource": "netkeirin",
+  "lineUpdatedAt": "2027-01-02T15:55:54.923Z",
+  "scoreType": "出走表掲載の競走得点",
+  "sourceUrls": [
+    "https://keirin.netkeiba.com/race/entry/?race_id=202701032306"
+  ],
+  "missingFields": [],
+  "updatedAt": "2027-01-02T15:55:54.923Z"
+}
